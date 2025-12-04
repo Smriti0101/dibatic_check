@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/aj/test/OKComputer_Android App Development/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/aj/test/OKComputer_Android App Development/app/src/main/res"><file name="activity_login" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/layout/activity_login.xml" qualifiers="" type="layout"/><file name="activity_splash" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/layout/activity_splash.xml" qualifiers="" type="layout"/><file name="activity_signup" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/layout/activity_signup.xml" qualifiers="" type="layout"/><file name="activity_profile" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/layout/activity_profile.xml" qualifiers="" type="layout"/><file path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/values/colors.xml" qualifiers=""><color name="primary">#D4AF37</color><color name="primary_dark">#B8941F</color><color name="primary_light">#F4E4BC</color><color name="primary_gold">#D4AF37</color><color name="secondary">#4A4A4A</color><color name="secondary_dark">#2C2C2C</color><color name="secondary_light">#6A6A6A</color><color name="background">#FAFAFA</color><color name="background_dark">#1A1A1A</color><color name="surface">#FFFFFF</color><color name="surface_dark">#2C2C2C</color><color name="text_primary">#1A1A1A</color><color name="text_secondary">#4A4A4A</color><color name="text_hint">#8A8A8A</color><color name="text_on_primary">#FFFFFF</color><color name="text_on_background">#1A1A1A</color><color name="white">#FFFFFF</color><color name="white_alpha_90">#E6FFFFFF</color><color name="white_alpha_70">#B3FFFFFF</color><color name="white_alpha_50">#80FFFFFF</color><color name="white_alpha_30">#4DFFFFFF</color><color name="white_alpha_10">#1AFFFFFF</color><color name="gray_100">#F5F5F5</color><color name="gray_200">#EEEEEE</color><color name="gray_300">#E0E0E0</color><color name="gray_400">#BDBDBD</color><color name="gray_500">#9E9E9E</color><color name="gray_600">#757575</color><color name="gray_700">#616161</color><color name="gray_800">#424242</color><color name="gray_900">#212121</color><color name="risk_low">#4CAF50</color><color name="risk_medium">#FF9800</color><color name="risk_high">#FF5722</color><color name="risk_critical">#F44336</color><color name="success">#4CAF50</color><color name="warning">#FF9800</color><color name="error">#F44336</color><color name="info">#2196F3</color><color name="chart_primary">#D4AF37</color><color name="chart_secondary">#B8941F</color><color name="chart_background">#FAFAFA</color><color name="chart_grid">#E0E0E0</color><color name="gradient_start">#D4AF37</color><color name="gradient_center">#B8941F</color><color name="gradient_end">#9A7B1A</color><color name="medical_blue">#1976D2</color><color name="medical_green">#388E3C</color><color name="medical_red">#D32F2F</color><color name="medical_orange">#F57C00</color><color name="dark_primary">#D4AF37</color><color name="dark_primary_variant">#B8941F</color><color name="dark_secondary">#4A4A4A</color><color name="dark_background">#121212</color><color name="dark_surface">#1E1E1E</color><color name="dark_error">#CF6679</color><color name="dark_text_primary">#FFFFFF</color><color name="dark_text_secondary">#B3FFFFFF</color></file><file path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">WorldHeart</string><string name="app_tagline">AI-Powered Heart Health</string><string name="version_info">Version 1.0.0</string><string name="ok">OK</string><string name="cancel">Cancel</string><string name="yes">Yes</string><string name="no">No</string><string name="save">Save</string><string name="delete">Delete</string><string name="edit">Edit</string><string name="share">Share</string><string name="search">Search</string><string name="loading">Loading…</string><string name="error">Error</string><string name="success">Success</string><string name="retry">Retry</string><string name="try_again">Try Again</string><string name="welcome_back">Welcome Back</string><string name="login_to_continue">Login to continue</string><string name="email_address">Email Address</string><string name="password">Password</string><string name="login">Login</string><string name="sign_up">Sign Up</string><string name="forgot_password">Forgot Password?</string><string name="dont_have_account">Don\'t have an account?</string><string name="create_account">Create Account</string><string name="name">Full Name</string><string name="phone_number">Phone Number</string><string name="date_of_birth">Date of Birth</string><string name="confirm_password">Confirm Password</string><string name="role">Role</string><string name="patient">Patient</string><string name="employee">Healthcare Employee</string><string name="dashboard">Dashboard</string><string name="patient_dashboard">Patient Dashboard</string><string name="employee_dashboard">Employee Dashboard</string><string name="new_prediction">New Prediction</string><string name="my_records">My Records</string><string name="staff_list">Staff List</string><string name="all_patients">All Patients</string><string name="profile">Profile</string><string name="settings">Settings</string><string name="logout">Logout</string><string name="heart_disease_prediction">Heart Disease Prediction</string><string name="predict_heart_disease">Predict Heart Disease</string><string name="health_information">Health Information</string><string name="personal_info">Personal Information</string><string name="medical_history">Medical History</string><string name="test_results">Test Results</string><string name="age">Age</string><string name="gender">Gender</string><string name="male">Male</string><string name="female">Female</string><string name="other">Other</string><string name="chest_pain_type">Chest Pain Type</string><string name="typical_angina">Typical Angina</string><string name="atypical_angina">Atypical Angina</string><string name="non_anginal_pain">Non-Anginal Pain</string><string name="asymptomatic">Asymptomatic</string><string name="resting_blood_pressure">Resting Blood Pressure (mm Hg)</string><string name="cholesterol">Serum Cholesterol (mg/dl)</string><string name="fasting_blood_sugar">Fasting Blood Sugar > 120 mg/dl</string><string name="resting_ecg">Resting ECG Results</string><string name="normal">Normal</string><string name="st_t_abnormality">ST-T Abnormality</string><string name="left_ventricular_hypertrophy">Left Ventricular Hypertrophy</string><string name="max_heart_rate">Maximum Heart Rate Achieved</string><string name="exercise_induced_angina">Exercise Induced Angina</string><string name="oldpeak">ST Depression (Oldpeak)</string><string name="slope">Slope of Peak Exercise ST Segment</string><string name="upsloping">Upsloping</string><string name="flat">Flat</string><string name="downsloping">Downsloping</string><string name="ca">Number of Major Vessels (0-4)</string><string name="thal">Thalassemia</string><string name="thal_normal">Normal</string><string name="thal_fixed_defect">Fixed Defect</string><string name="thal_reversable_defect">Reversable Defect</string><string name="prediction_result">Prediction Result</string><string name="no_heart_disease">No Heart Disease</string><string name="heart_disease_detected">Heart Disease Detected</string><string name="risk_level">Risk Level</string><string name="low">Low</string><string name="medium">Medium</string><string name="high">High</string><string name="critical">Critical</string><string name="probability">Probability</string><string name="confidence">Confidence</string><string name="recommendations">Recommendations</string><string name="feature_importance">Key Risk Factors</string><string name="save_result">Save Result</string><string name="voice_announcement">Voice Announcement</string><string name="voice_on">🔊 Voice ON</string><string name="voice_off">🔇 Voice OFF</string><string name="error_empty_field">This field is required</string><string name="error_invalid_email">Invalid email format</string><string name="error_invalid_password">Password must be at least 6 characters</string><string name="error_password_mismatch">Passwords do not match</string><string name="error_network">Network error. Please check your connection.</string><string name="error_server">Server error. Please try again later.</string><string name="error_unknown">An unknown error occurred.</string><string name="error_invalid_age">Age must be between 18 and 120</string><string name="error_invalid_blood_pressure">Blood pressure must be between 70 and 250</string><string name="error_invalid_cholesterol">Cholesterol must be between 100 and 600</string><string name="error_invalid_heart_rate">Heart rate must be between 60 and %1$d</string><string name="error_invalid_oldpeak">Oldpeak must be between 0.0 and 10.0</string><string name="error_invalid_ca">Number of vessels must be between 0 and 4</string><string name="login_success">Login successful</string><string name="signup_success">Account created successfully</string><string name="prediction_saved">Prediction result saved successfully</string><string name="data_saved">Data saved successfully</string><string name="profile_updated">Profile updated successfully</string><string name="warning_high_risk">High risk detected. Please consult a healthcare provider.</string><string name="warning_critical_risk">Critical risk detected. Seek immediate medical attention.</string><string name="warning_incomplete_data">Please fill in all required fields.</string><string name="info_prediction_accuracy">Prediction accuracy: 95.78%</string><string name="info_model_version">Model version: 1.0.0</string><string name="info_processing_time">Processing time: %d ms</string><string name="info_consult_doctor">This prediction is for informational purposes only. Please consult a healthcare provider for medical advice.</string><string name="app_logo">WorldHeart App Logo</string><string name="navigate_back">Navigate back</string><string name="open_navigation_menu">Open navigation menu</string><string name="close_navigation_menu">Close navigation menu</string><string name="prediction_loading">Analyzing health data</string><string name="prediction_complete">Prediction analysis complete</string><string name="cd_heart_icon">Heart icon with pulse</string><string name="cd_prediction_chart">Prediction probability chart</string><string name="cd_risk_indicator">Risk level indicator</string><string name="cd_voice_toggle">Voice announcement toggle</string><string name="cd_save_button">Save prediction result</string></file><file path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.WorldHeart" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        
+        <item name="android:windowBackground">@color/background</item>
+        
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        
+        
+        <item name="materialButtonStyle">@style/Widget.WorldHeart.Button</item>
+        <item name="textInputStyle">@style/Widget.WorldHeart.TextInputLayout</item>
+        <item name="floatingActionButtonStyle">@style/Widget.WorldHeart.FloatingActionButton</item>
+        <item name="appBarLayoutStyle">@style/Widget.WorldHeart.AppBarLayout</item>
+        <item name="toolbarStyle">@style/Widget.WorldHeart.Toolbar</item>
+        
+        
+        <item name="navigationViewStyle">@style/Widget.WorldHeart.NavigationView</item>
+        
+        
+        <item name="cardViewStyle">@style/Widget.WorldHeart.CardView</item>
+    </style><style name="Theme.WorldHeart.Light" parent="Theme.WorldHeart">
+        <item name="android:windowLightStatusBar">true</item>
+    </style><style name="Theme.WorldHeart.Dark" parent="Theme.WorldHeart">
+        <item name="colorPrimary">@color/dark_primary</item>
+        <item name="colorPrimaryVariant">@color/dark_primary_variant</item>
+        <item name="colorSecondary">@color/dark_secondary</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorError">@color/dark_error</item>
+        <item name="android:textColorPrimary">@color/dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/dark_text_secondary</item>
+    </style><style name="Theme.WorldHeart.Splash" parent="Theme.WorldHeart">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style><style name="Widget.WorldHeart.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="elevation">4dp</item>
+    </style><style name="Widget.WorldHeart.Button.OutlinedButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style><style name="Widget.WorldHeart.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style><style name="Widget.WorldHeart.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style><style name="Widget.WorldHeart.AppBarLayout" parent="Widget.MaterialComponents.AppBarLayout.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="elevation">4dp</item>
+    </style><style name="Widget.WorldHeart.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/white_alpha_70</item>
+    </style><style name="Widget.WorldHeart.NavigationView" parent="Widget.MaterialComponents.NavigationView">
+        <item name="itemIconTint">@color/nav_item_color_state</item>
+        <item name="itemTextColor">@color/nav_item_color_state</item>
+        <item name="itemBackground">@drawable/nav_item_background</item>
+    </style><style name="Widget.WorldHeart.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="strokeColor">@color/gray_200</item>
+        <item name="strokeWidth">1dp</item>
+    </style><style name="Widget.WorldHeart.Chip" parent="Widget.MaterialComponents.Chip.Action">
+        <item name="chipBackgroundColor">@color/chip_background_color_state</item>
+        <item name="android:textColor">@color/chip_text_color_state</item>
+        <item name="checkedIconEnabled">true</item>
+    </style><style name="Widget.WorldHeart.TabLayout" parent="Widget.MaterialComponents.TabLayout">
+        <item name="tabIndicatorColor">@color/primary</item>
+        <item name="tabSelectedTextColor">@color/primary</item>
+        <item name="tabTextColor">@color/text_secondary</item>
+        <item name="tabIndicatorHeight">3dp</item>
+        <item name="tabIndicatorGravity">bottom</item>
+    </style><style name="Widget.WorldHeart.ProgressBar" parent="Widget.AppCompat.ProgressBar">
+        <item name="android:indeterminateTint">@color/primary</item>
+    </style><style name="Widget.WorldHeart.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:thumbTint">@color/primary</item>
+    </style><style name="Widget.WorldHeart.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="trackTint">@color/switch_track_color_state</item>
+        <item name="thumbTint">@color/switch_thumb_color_state</item>
+    </style><style name="Widget.WorldHeart.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/radio_button_color_state</item>
+    </style><style name="Widget.WorldHeart.CheckBox" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/check_box_color_state</item>
+    </style><style name="Widget.WorldHeart.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:background">@drawable/spinner_background</item>
+        <item name="android:popupBackground">@color/surface</item>
+    </style><style name="Widget.WorldHeart.Divider" parent="Widget.MaterialComponents.MaterialDivider">
+        <item name="dividerColor">@color/gray_300</item>
+        <item name="dividerThickness">1dp</item>
+    </style><style name="Widget.WorldHeart.Snackbar" parent="Widget.MaterialComponents.Snackbar">
+        <item name="android:background">@color/primary_dark</item>
+        <item name="android:textColor">@color/white</item>
+    </style><style name="Widget.WorldHeart.BottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="android:background">@drawable/bottom_sheet_background</item>
+        <item name="behavior_peekHeight">300dp</item>
+    </style><style name="Widget.WorldHeart.Dialog" parent="ThemeOverlay.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+        <item name="colorSurface">@color/surface</item>
+    </style><style name="Widget.WorldHeart.AlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:background">@drawable/dialog_background</item>
+    </style><style name="Widget.WorldHeart.DatePicker" parent="android:Widget.Material.DatePicker">
+        <item name="android:headerBackground">@color/primary</item>
+        <item name="android:yearListSelectorColor">@color/primary_light</item>
+    </style><style name="Widget.WorldHeart.TimePicker" parent="android:Widget.Material.TimePicker">
+        <item name="android:headerBackground">@color/primary</item>
+        <item name="android:numbersBackgroundColor">@color/primary_light</item>
+    </style><style name="Widget.WorldHeart.RatingBar" parent="Widget.AppCompat.RatingBar">
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:secondaryProgressTint">@color/gray_300</item>
+    </style><style name="Widget.WorldHeart.EditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:background">@drawable/edit_text_background</item>
+        <item name="android:padding">12dp</item>
+    </style><style name="Widget.WorldHeart.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style><style name="TextAppearance.WorldHeart.Button" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+    </style><style name="TextAppearance.WorldHeart.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style><style name="TextAppearance.WorldHeart.Body1" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style><style name="TextAppearance.WorldHeart.Body2" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style><style name="TextAppearance.WorldHeart.Headline4" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.WorldHeart.Subtitle1" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style></file><file name="bg_gradient" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/bg_gradient.xml" qualifiers="" type="drawable"/><file name="bg_splash" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/bg_splash.xml" qualifiers="" type="drawable"/><file name="ic_heart_pulse" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/ic_heart_pulse.xml" qualifiers="" type="drawable"/><file name="ic_email" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/ic_email.xml" qualifiers="" type="drawable"/><file name="ic_lock" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/ic_lock.xml" qualifiers="" type="drawable"/><file name="circle_background" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/circle_background.xml" qualifiers="" type="drawable"/><file name="role_badge" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/role_badge.xml" qualifiers="" type="drawable"/><file name="nav_item_background" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/nav_item_background.xml" qualifiers="" type="drawable"/><file name="spinner_background" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/spinner_background.xml" qualifiers="" type="drawable"/><file name="bottom_sheet_background" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/bottom_sheet_background.xml" qualifiers="" type="drawable"/><file name="dialog_background" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/dialog_background.xml" qualifiers="" type="drawable"/><file name="edit_text_background" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/edit_text_background.xml" qualifiers="" type="drawable"/><file name="data_extraction_rules" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/xml/data_extraction_rules.xml" qualifiers="" type="xml"/><file name="backup_rules" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/xml/backup_rules.xml" qualifiers="" type="xml"/><file name="ic_launcher" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/mipmap-mdpi/ic_launcher.xml" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/mipmap-mdpi/ic_launcher_round.xml" qualifiers="mdpi-v4" type="mipmap"/><file name="nav_item_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/nav_item_color_state.xml" qualifiers="" type="color"/><file name="chip_background_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/chip_background_color_state.xml" qualifiers="" type="color"/><file name="chip_text_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/chip_text_color_state.xml" qualifiers="" type="color"/><file name="switch_track_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/switch_track_color_state.xml" qualifiers="" type="color"/><file name="switch_thumb_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/switch_thumb_color_state.xml" qualifiers="" type="color"/><file name="radio_button_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/radio_button_color_state.xml" qualifiers="" type="color"/><file name="check_box_color_state" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/color/check_box_color_state.xml" qualifiers="" type="color"/><file name="dashboard_menu" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/menu/dashboard_menu.xml" qualifiers="" type="menu"/><file name="ic_menu" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/drawable/ic_menu.xml" qualifiers="" type="drawable"/><file name="activity_dashboard" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/layout/activity_dashboard.xml" qualifiers="" type="layout"/><file name="activity_prediction" path="/home/aj/test/OKComputer_Android App Development/app/src/main/res/layout/activity_prediction.xml" qualifiers="" type="layout"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/aj/test/OKComputer_Android App Development/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/aj/test/OKComputer_Android App Development/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/aj/test/OKComputer_Android App Development/app/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/home/aj/test/OKComputer_Android App Development/app/build/generated/res/resValues/debug"/></dataSet><mergedItems/></merger>

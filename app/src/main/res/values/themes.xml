@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base Application Theme -->
+    <style name="Theme.WorldHeart" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <!-- Background color -->
+        <item name="android:windowBackground">@color/background</item>
+        
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        
+        <!-- Material Components -->
+        <item name="materialButtonStyle">@style/Widget.WorldHeart.Button</item>
+        <item name="textInputStyle">@style/Widget.WorldHeart.TextInputLayout</item>
+        <item name="floatingActionButtonStyle">@style/Widget.WorldHeart.FloatingActionButton</item>
+        <item name="appBarLayoutStyle">@style/Widget.WorldHeart.AppBarLayout</item>
+        <item name="toolbarStyle">@style/Widget.WorldHeart.Toolbar</item>
+        
+        <!-- Navigation -->
+        <item name="navigationViewStyle">@style/Widget.WorldHeart.NavigationView</item>
+        
+        <!-- Custom attributes -->
+        <item name="cardViewStyle">@style/Widget.WorldHeart.CardView</item>
+    </style>
+
+    <!-- Light Theme -->
+    <style name="Theme.WorldHeart.Light" parent="Theme.WorldHeart">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Dark Theme -->
+    <style name="Theme.WorldHeart.Dark" parent="Theme.WorldHeart">
+        <item name="colorPrimary">@color/dark_primary</item>
+        <item name="colorPrimaryVariant">@color/dark_primary_variant</item>
+        <item name="colorSecondary">@color/dark_secondary</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorError">@color/dark_error</item>
+        <item name="android:textColorPrimary">@color/dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/dark_text_secondary</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="Theme.WorldHeart.Splash" parent="Theme.WorldHeart">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Custom Button Style -->
+    <style name="Widget.WorldHeart.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <!-- Custom Outlined Button Style -->
+    <style name="Widget.WorldHeart.Button.OutlinedButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Custom Text Input Layout Style -->
+    <style name="Widget.WorldHeart.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+    <!-- Custom Floating Action Button Style -->
+    <style name="Widget.WorldHeart.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- Custom AppBar Style -->
+    <style name="Widget.WorldHeart.AppBarLayout" parent="Widget.MaterialComponents.AppBarLayout.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <!-- Custom Toolbar Style -->
+    <style name="Widget.WorldHeart.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/white_alpha_70</item>
+    </style>
+
+    <!-- Custom Navigation View Style -->
+    <style name="Widget.WorldHeart.NavigationView" parent="Widget.MaterialComponents.NavigationView">
+        <item name="itemIconTint">@color/nav_item_color_state</item>
+        <item name="itemTextColor">@color/nav_item_color_state</item>
+        <item name="itemBackground">@drawable/nav_item_background</item>
+    </style>
+
+    <!-- Custom CardView Style -->
+    <style name="Widget.WorldHeart.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="strokeColor">@color/gray_200</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Custom Chip Style -->
+    <style name="Widget.WorldHeart.Chip" parent="Widget.MaterialComponents.Chip.Action">
+        <item name="chipBackgroundColor">@color/chip_background_color_state</item>
+        <item name="android:textColor">@color/chip_text_color_state</item>
+        <item name="checkedIconEnabled">true</item>
+    </style>
+
+    <!-- Custom TabLayout Style -->
+    <style name="Widget.WorldHeart.TabLayout" parent="Widget.MaterialComponents.TabLayout">
+        <item name="tabIndicatorColor">@color/primary</item>
+        <item name="tabSelectedTextColor">@color/primary</item>
+        <item name="tabTextColor">@color/text_secondary</item>
+        <item name="tabIndicatorHeight">3dp</item>
+        <item name="tabIndicatorGravity">bottom</item>
+    </style>
+
+    <!-- Custom ProgressBar Style -->
+    <style name="Widget.WorldHeart.ProgressBar" parent="Widget.AppCompat.ProgressBar">
+        <item name="android:indeterminateTint">@color/primary</item>
+    </style>
+
+    <!-- Custom SeekBar Style -->
+    <style name="Widget.WorldHeart.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:thumbTint">@color/primary</item>
+    </style>
+
+    <!-- Custom Switch Style -->
+    <style name="Widget.WorldHeart.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="trackTint">@color/switch_track_color_state</item>
+        <item name="thumbTint">@color/switch_thumb_color_state</item>
+    </style>
+
+    <!-- Custom RadioButton Style -->
+    <style name="Widget.WorldHeart.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/radio_button_color_state</item>
+    </style>
+
+    <!-- Custom CheckBox Style -->
+    <style name="Widget.WorldHeart.CheckBox" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/check_box_color_state</item>
+    </style>
+
+    <!-- Custom Spinner Style -->
+    <style name="Widget.WorldHeart.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:background">@drawable/spinner_background</item>
+        <item name="android:popupBackground">@color/surface</item>
+    </style>
+
+    <!-- Custom Divider Style -->
+    <style name="Widget.WorldHeart.Divider" parent="Widget.MaterialComponents.MaterialDivider">
+        <item name="dividerColor">@color/gray_300</item>
+        <item name="dividerThickness">1dp</item>
+    </style>
+
+    <!-- Custom Snackbar Style -->
+    <style name="Widget.WorldHeart.Snackbar" parent="Widget.MaterialComponents.Snackbar">
+        <item name="android:background">@color/primary_dark</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Custom BottomSheet Style -->
+    <style name="Widget.WorldHeart.BottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="android:background">@drawable/bottom_sheet_background</item>
+        <item name="behavior_peekHeight">300dp</item>
+    </style>
+
+    <!-- Custom Dialog Style -->
+    <style name="Widget.WorldHeart.Dialog" parent="ThemeOverlay.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+
+    <!-- Custom AlertDialog Style -->
+    <style name="Widget.WorldHeart.AlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:background">@drawable/dialog_background</item>
+    </style>
+
+    <!-- Custom DatePicker Style -->
+    <style name="Widget.WorldHeart.DatePicker" parent="android:Widget.Material.DatePicker">
+        <item name="android:headerBackground">@color/primary</item>
+        <item name="android:yearListSelectorColor">@color/primary_light</item>
+    </style>
+
+    <!-- Custom TimePicker Style -->
+    <style name="Widget.WorldHeart.TimePicker" parent="android:Widget.Material.TimePicker">
+        <item name="android:headerBackground">@color/primary</item>
+        <item name="android:numbersBackgroundColor">@color/primary_light</item>
+    </style>
+
+    <!-- Custom RatingBar Style -->
+    <style name="Widget.WorldHeart.RatingBar" parent="Widget.AppCompat.RatingBar">
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:secondaryProgressTint">@color/gray_300</item>
+    </style>
+
+    <!-- Custom EditText Style -->
+    <style name="Widget.WorldHeart.EditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:background">@drawable/edit_text_background</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Custom TextView Style -->
+    <style name="Widget.WorldHeart.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <!-- Custom Button Text Style -->
+    <style name="TextAppearance.WorldHeart.Button" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Custom Caption Text Style -->
+    <style name="TextAppearance.WorldHeart.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Custom Body Text Style -->
+    <style name="TextAppearance.WorldHeart.Body1" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Custom Body2 Text Style -->
+    <style name="TextAppearance.WorldHeart.Body2" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Custom Headline Text Style -->
+    <style name="TextAppearance.WorldHeart.Headline4" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Custom Subtitle Text Style -->
+    <style name="TextAppearance.WorldHeart.Subtitle1" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-mergeDebugResources-55:/layout/activity_splash.xml",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-mergeDebugResources-55:/layout/activity_login.xml",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-mergeDebugResources-55:/layout/activity_signup.xml",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.worldheart.app-mergeDebugResources-55:/layout/activity_prediction.xml",
+        "source": "com.worldheart.app-main-58:/layout/activity_prediction.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-mergeDebugResources-55:/layout/activity_profile.xml",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-mergeDebugResources-55:/layout/activity_dashboard.xml",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-mergeDebugResources-55:/layout/activity_prediction.xml",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_prediction.xml"
+    }
+]

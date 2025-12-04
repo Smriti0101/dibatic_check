@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#D4AF37</color>
+    <color name="primary_dark">#B8941F</color>
+    <color name="primary_light">#F4E4BC</color>
+    <color name="primary_gold">#D4AF37</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#4A4A4A</color>
+    <color name="secondary_dark">#2C2C2C</color>
+    <color name="secondary_light">#6A6A6A</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="background_dark">#1A1A1A</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dark">#2C2C2C</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#4A4A4A</color>
+    <color name="text_hint">#8A8A8A</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_background">#1A1A1A</color>
+    
+    <!-- White Variants -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_alpha_90">#E6FFFFFF</color>
+    <color name="white_alpha_70">#B3FFFFFF</color>
+    <color name="white_alpha_50">#80FFFFFF</color>
+    <color name="white_alpha_30">#4DFFFFFF</color>
+    <color name="white_alpha_10">#1AFFFFFF</color>
+    
+    <!-- Gray Colors -->
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_800">#424242</color>
+    <color name="gray_900">#212121</color>
+    
+    <!-- Risk Level Colors -->
+    <color name="risk_low">#4CAF50</color>
+    <color name="risk_medium">#FF9800</color>
+    <color name="risk_high">#FF5722</color>
+    <color name="risk_critical">#F44336</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Chart Colors -->
+    <color name="chart_primary">#D4AF37</color>
+    <color name="chart_secondary">#B8941F</color>
+    <color name="chart_background">#FAFAFA</color>
+    <color name="chart_grid">#E0E0E0</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#D4AF37</color>
+    <color name="gradient_center">#B8941F</color>
+    <color name="gradient_end">#9A7B1A</color>
+    
+    <!-- Medical Theme Colors -->
+    <color name="medical_blue">#1976D2</color>
+    <color name="medical_green">#388E3C</color>
+    <color name="medical_red">#D32F2F</color>
+    <color name="medical_orange">#F57C00</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="dark_primary">#D4AF37</color>
+    <color name="dark_primary_variant">#B8941F</color>
+    <color name="dark_secondary">#4A4A4A</color>
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_error">#CF6679</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#B3FFFFFF</color>
+    
+</resources>

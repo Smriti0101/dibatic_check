@@ -1,0 +1,59 @@
+com.worldheart.app-lifecycle-livedata-2.7.0-0 /home/aj/.gradle/caches/transforms-3/0278d765ac5daf46d4d393c1042d9b10/transformed/lifecycle-livedata-2.7.0/res
+com.worldheart.app-jetified-annotation-experimental-1.3.0-1 /home/aj/.gradle/caches/transforms-3/0a2e3163ad9e2603dd7723e254817ada/transformed/jetified-annotation-experimental-1.3.0/res
+com.worldheart.app-lifecycle-runtime-2.7.0-2 /home/aj/.gradle/caches/transforms-3/0eca116e144eb263faeb74596404a854/transformed/lifecycle-runtime-2.7.0/res
+com.worldheart.app-navigation-runtime-2.7.6-3 /home/aj/.gradle/caches/transforms-3/133b45f66c08233cd0a261cc88474187/transformed/navigation-runtime-2.7.6/res
+com.worldheart.app-jetified-savedstate-1.2.1-4 /home/aj/.gradle/caches/transforms-3/1c484515faeff50b190daa794b123a80/transformed/jetified-savedstate-1.2.1/res
+com.worldheart.app-material-1.11.0-5 /home/aj/.gradle/caches/transforms-3/1d2cced1a6410470a43cfe81dfa77836/transformed/material-1.11.0/res
+com.worldheart.app-transition-1.4.1-6 /home/aj/.gradle/caches/transforms-3/2b08586f8c2e7dbbc84013babe89588c/transformed/transition-1.4.1/res
+com.worldheart.app-jetified-lifecycle-viewmodel-ktx-2.7.0-7 /home/aj/.gradle/caches/transforms-3/2f83c023d168afe08a85a2524b8fecd2/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/res
+com.worldheart.app-cardview-1.0.0-8 /home/aj/.gradle/caches/transforms-3/3009b4cf7e74d412c18a8260e65ede43/transformed/cardview-1.0.0/res
+com.worldheart.app-jetified-hilt-work-1.1.0-9 /home/aj/.gradle/caches/transforms-3/36585b73c35d35c18e9aa9ca3a55f931/transformed/jetified-hilt-work-1.1.0/res
+com.worldheart.app-jetified-emoji2-1.2.0-10 /home/aj/.gradle/caches/transforms-3/42d33f983a0cfef4ce0ae49a540b3423/transformed/jetified-emoji2-1.2.0/res
+com.worldheart.app-navigation-ui-ktx-2.7.6-11 /home/aj/.gradle/caches/transforms-3/4bb3f1584411886cc8f30932f0f1fce2/transformed/navigation-ui-ktx-2.7.6/res
+com.worldheart.app-lifecycle-viewmodel-2.7.0-12 /home/aj/.gradle/caches/transforms-3/518a990fb82c500a0f668c63fcc7e721/transformed/lifecycle-viewmodel-2.7.0/res
+com.worldheart.app-appcompat-1.6.1-13 /home/aj/.gradle/caches/transforms-3/604f3f34f4fa8b68fcde0ca12f44fd75/transformed/appcompat-1.6.1/res
+com.worldheart.app-navigation-runtime-ktx-2.7.6-14 /home/aj/.gradle/caches/transforms-3/6c2866239d0b2849273ea2fabb5de85b/transformed/navigation-runtime-ktx-2.7.6/res
+com.worldheart.app-navigation-common-ktx-2.7.6-15 /home/aj/.gradle/caches/transforms-3/6e09f831a7cb7cb54947352a3e0a1399/transformed/navigation-common-ktx-2.7.6/res
+com.worldheart.app-sqlite-2.4.0-16 /home/aj/.gradle/caches/transforms-3/7501e1141221f93d744f61b7fda799e3/transformed/sqlite-2.4.0/res
+com.worldheart.app-navigation-fragment-2.7.6-17 /home/aj/.gradle/caches/transforms-3/7c4b7a4b37f5b57eec2ef604bdc861d4/transformed/navigation-fragment-2.7.6/res
+com.worldheart.app-jetified-lifecycle-livedata-core-ktx-2.7.0-18 /home/aj/.gradle/caches/transforms-3/7cfc2f382d9ccd0c6b3a055633016802/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.worldheart.app-coordinatorlayout-1.1.0-19 /home/aj/.gradle/caches/transforms-3/8245d229274e8718c29624dbc10c0790/transformed/coordinatorlayout-1.1.0/res
+com.worldheart.app-jetified-lifecycle-service-2.7.0-20 /home/aj/.gradle/caches/transforms-3/86e873341e92f9b64783ed3ee00ce2b5/transformed/jetified-lifecycle-service-2.7.0/res
+com.worldheart.app-constraintlayout-2.1.4-21 /home/aj/.gradle/caches/transforms-3/87d9d37503209cca595586c4da17d7db/transformed/constraintlayout-2.1.4/res
+com.worldheart.app-jetified-fragment-ktx-1.6.2-22 /home/aj/.gradle/caches/transforms-3/8b4703bdc078ce2f447a073ffccb76c0/transformed/jetified-fragment-ktx-1.6.2/res
+com.worldheart.app-work-runtime-ktx-2.9.0-23 /home/aj/.gradle/caches/transforms-3/8bac3e3bc9ba08e2fd2ed852bb9c1343/transformed/work-runtime-ktx-2.9.0/res
+com.worldheart.app-core-1.12.0-24 /home/aj/.gradle/caches/transforms-3/8cd6872c1d6d3a6ca30ee9a440141228/transformed/core-1.12.0/res
+com.worldheart.app-navigation-fragment-ktx-2.7.6-25 /home/aj/.gradle/caches/transforms-3/8e1aa453ed5b779e27e7fc91070c73df/transformed/navigation-fragment-ktx-2.7.6/res
+com.worldheart.app-work-runtime-2.9.0-26 /home/aj/.gradle/caches/transforms-3/909a96f7cf792af6ba94f980d328f731/transformed/work-runtime-2.9.0/res
+com.worldheart.app-sqlite-framework-2.4.0-27 /home/aj/.gradle/caches/transforms-3/92855a73d8ec919bf27c2dcf4a4ae463/transformed/sqlite-framework-2.4.0/res
+com.worldheart.app-navigation-ui-2.7.6-28 /home/aj/.gradle/caches/transforms-3/9473757dd7d888985e8b52de314c4123/transformed/navigation-ui-2.7.6/res
+com.worldheart.app-jetified-lifecycle-livedata-ktx-2.7.0-29 /home/aj/.gradle/caches/transforms-3/9656ffb42c9a673cbf4dd3f13db5fe0d/transformed/jetified-lifecycle-livedata-ktx-2.7.0/res
+com.worldheart.app-jetified-appcompat-resources-1.6.1-30 /home/aj/.gradle/caches/transforms-3/99e25c32acd7db362584cde9be023f9c/transformed/jetified-appcompat-resources-1.6.1/res
+com.worldheart.app-jetified-activity-ktx-1.8.2-31 /home/aj/.gradle/caches/transforms-3/a94e18b5de4fbebe0ebbe873d8f060c9/transformed/jetified-activity-ktx-1.8.2/res
+com.worldheart.app-jetified-lifecycle-process-2.7.0-32 /home/aj/.gradle/caches/transforms-3/b0c6dddb5ba50c315ece72e6a8a79ff1/transformed/jetified-lifecycle-process-2.7.0/res
+com.worldheart.app-navigation-common-2.7.6-33 /home/aj/.gradle/caches/transforms-3/b0d3d66febb97d2dfc671a351414eeae/transformed/navigation-common-2.7.6/res
+com.worldheart.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-34 /home/aj/.gradle/caches/transforms-3/b163e0d5e21d9bec1f8c9b0182f0e75f/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.worldheart.app-jetified-window-1.0.0-35 /home/aj/.gradle/caches/transforms-3/b21d0153b22428c0581a82f5194827e4/transformed/jetified-window-1.0.0/res
+com.worldheart.app-jetified-emoji2-views-helper-1.2.0-36 /home/aj/.gradle/caches/transforms-3/b79e5b3fce9993a34e5235da7c8ae376/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.worldheart.app-jetified-profileinstaller-1.3.0-37 /home/aj/.gradle/caches/transforms-3/b8810cf52a5202228e2273f18664c7c3/transformed/jetified-profileinstaller-1.3.0/res
+com.worldheart.app-jetified-core-ktx-1.12.0-38 /home/aj/.gradle/caches/transforms-3/bfffff86521dcef176acd80824911bfa/transformed/jetified-core-ktx-1.12.0/res
+com.worldheart.app-jetified-viewpager2-1.0.0-39 /home/aj/.gradle/caches/transforms-3/c1bc1e5c533f30bad918ec8a8f9a1087/transformed/jetified-viewpager2-1.0.0/res
+com.worldheart.app-jetified-lifecycle-runtime-ktx-2.7.0-40 /home/aj/.gradle/caches/transforms-3/c77835b237b7f0bf60fe7790add1942f/transformed/jetified-lifecycle-runtime-ktx-2.7.0/res
+com.worldheart.app-jetified-startup-runtime-1.1.1-41 /home/aj/.gradle/caches/transforms-3/cb0fd0d5ab7c3b91c70a877fd0c6cbf1/transformed/jetified-startup-runtime-1.1.1/res
+com.worldheart.app-drawerlayout-1.1.1-42 /home/aj/.gradle/caches/transforms-3/cd541d5576028c3e4eec188853f8f8df/transformed/drawerlayout-1.1.1/res
+com.worldheart.app-jetified-savedstate-ktx-1.2.1-43 /home/aj/.gradle/caches/transforms-3/cd889f05f30e4be029ccfb90701653b5/transformed/jetified-savedstate-ktx-1.2.1/res
+com.worldheart.app-lifecycle-livedata-core-2.7.0-44 /home/aj/.gradle/caches/transforms-3/ce0ec3ab30fe781103fcbc90215f1fae/transformed/lifecycle-livedata-core-2.7.0/res
+com.worldheart.app-recyclerview-1.1.0-45 /home/aj/.gradle/caches/transforms-3/d2341f5aec4aede1115812ba88e3a401/transformed/recyclerview-1.1.0/res
+com.worldheart.app-jetified-activity-1.8.2-46 /home/aj/.gradle/caches/transforms-3/d8a7fb8029803d8c88e65bf59261b462/transformed/jetified-activity-1.8.2/res
+com.worldheart.app-jetified-room-ktx-2.6.1-47 /home/aj/.gradle/caches/transforms-3/d9d6a499fc9146ddc94c7d82a497bd3d/transformed/jetified-room-ktx-2.6.1/res
+com.worldheart.app-slidingpanelayout-1.2.0-48 /home/aj/.gradle/caches/transforms-3/dfdb74253f8526720b682007af42b38a/transformed/slidingpanelayout-1.2.0/res
+com.worldheart.app-core-runtime-2.2.0-49 /home/aj/.gradle/caches/transforms-3/e0c98723988df8140491509c8b690637/transformed/core-runtime-2.2.0/res
+com.worldheart.app-room-runtime-2.6.1-50 /home/aj/.gradle/caches/transforms-3/e9dd8ed7ea121042f5a1619418d66902/transformed/room-runtime-2.6.1/res
+com.worldheart.app-fragment-1.6.2-51 /home/aj/.gradle/caches/transforms-3/ea34991c78a04cceec8391f36b3a0cf5/transformed/fragment-1.6.2/res
+com.worldheart.app-pngs-52 /home/aj/test/OKComputer_Android App Development/app/build/generated/res/pngs/debug
+com.worldheart.app-resValues-53 /home/aj/test/OKComputer_Android App Development/app/build/generated/res/resValues/debug
+com.worldheart.app-packageDebugResources-54 /home/aj/test/OKComputer_Android App Development/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.worldheart.app-packageDebugResources-55 /home/aj/test/OKComputer_Android App Development/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.worldheart.app-merged_res-56 /home/aj/test/OKComputer_Android App Development/app/build/intermediates/merged_res/debug
+com.worldheart.app-debug-57 /home/aj/test/OKComputer_Android App Development/app/src/debug/res
+com.worldheart.app-main-58 /home/aj/test/OKComputer_Android App Development/app/src/main/res

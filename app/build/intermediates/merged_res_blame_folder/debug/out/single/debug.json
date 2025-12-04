@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_ic_heart_pulse.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/ic_heart_pulse.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_bg_gradient.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_spinner_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_dialog_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_ic_email.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_check_box_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/check_box_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_nav_item_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/nav_item_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_ic_lock.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/layout_activity_splash.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/layout_activity_dashboard.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_role_badge.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/role_badge.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/menu_dashboard_menu.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/menu/dashboard_menu.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/layout_activity_signup.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_switch_track_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/switch_track_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_bg_splash.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/bg_splash.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_edit_text_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/edit_text_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_nav_item_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/nav_item_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_radio_button_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/radio_button_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/layout_activity_login.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/xml_backup_rules.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_ic_menu.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/ic_menu.xml"
+    },
+    {
+        "merged": "com.worldheart.app-merged_res-56:/layout_activity_prediction.xml.flat",
+        "source": "com.worldheart.app-main-58:/layout/activity_prediction.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_chip_text_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/chip_text_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/layout_activity_prediction.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_prediction.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_chip_background_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/chip_background_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_bottom_sheet_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/bottom_sheet_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/color_switch_thumb_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/color/switch_thumb_color_state.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/drawable_circle_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-56:/layout_activity_profile.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-58:/layout/activity_profile.xml"
+    }
+]
