@@ -33,6 +33,15 @@ class WorldHeartApplication : Application(), Configuration.Provider {
         // Initialize preferences
         PreferenceManager.initialize(this)
         
+        // Initialize theme manager
+        com.worldheart.utils.ThemeManager.initialize(this)
+        
+        // Initialize crash reporting
+        com.worldheart.utils.CrashReportingHelper.initialize(this)
+        
+        // Initialize notification channel
+        com.worldheart.utils.NotificationHelper.createNotificationChannel(this)
+        
         Timber.d("WorldHeart Application initialized")
     }
 

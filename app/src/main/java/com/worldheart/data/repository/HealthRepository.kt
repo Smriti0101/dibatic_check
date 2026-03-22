@@ -1,38 +1,51 @@
 package com.worldheart.data.repository
 
+import com.worldheart.data.local.dao.HealthDataDao
 import com.worldheart.data.model.HealthData
+import kotlinx.coroutines.flow.Flow
 import javax.inject.Inject
 import javax.inject.Singleton
 
 @Singleton
-class HealthRepository @Inject constructor() {
+class HealthRepository @Inject constructor(
+    private val healthDataDao: HealthDataDao
+) {
     
-    private val healthDataList = mutableListOf<HealthData>()
-    private var nextId = 1L
-    
-    // Mock implementation - replace with actual database operations
     suspend fun saveHealthData(healthData: HealthData): HealthData {
-        // Simulate database delay
-        kotlinx.coroutines.delay(100)
-        
-        val savedData = healthData.copy(id = nextId++)
-        healthDataList.add(savedData)
-        return savedData
+        val id = healthDataDao.insertHealthData(healthData)
+        return healthData.copy(id = id)
     }
     
     suspend fun getHealthDataById(id: Long): HealthData? {
-        kotlinx.coroutines.delay(50)
-        return healthDataList.find { it.id == id }
+        return healthDataDao.getHealthDataById(id)
     }
     
-    suspend fun getAllHealthData(userId: String): List<HealthData> {
-        kotlinx.coroutines.delay(50)
-        return healthDataList.filter { it.userId == userId }
+    fun getAllHealthData(userId: String): Flow<List<HealthData>> {
+        return healthDataDao.getAllHealthData(userId)
+    }
+    
+    suspend fun getRecentHealthData(userId: String, limit: Int = 10): List<HealthData> {
+        return healthDataDao.getRecentHealthData(userId, limit)
+    }
+    
+    suspend fun getUnsyncedHealthData(userId: String): List<HealthData> {
+        return healthDataDao.getUnsyncedHealthData(userId)
     }
     
     suspend fun deleteHealthData(id: Long) {
-        kotlinx.coroutines.delay(50)
-        healthDataList.removeAll { it.id == id }
+        healthDataDao.deleteHealthDataById(id)
+    }
+    
+    suspend fun markAsSynced(id: Long) {
+        healthDataDao.markAsSynced(id)
+    }
+    
+    suspend fun getHealthDataCount(userId: String): Int {
+        return healthDataDao.getHealthDataCount(userId)
+    }
+    
+    suspend fun getHealthDataByDateRange(userId: String, startDate: java.util.Date, endDate: java.util.Date): List<HealthData> {
+        return healthDataDao.getHealthDataByDateRange(userId, startDate, endDate)
     }
 }
 

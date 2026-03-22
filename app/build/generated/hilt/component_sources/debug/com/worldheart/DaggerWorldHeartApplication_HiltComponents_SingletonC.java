@@ -14,12 +14,19 @@ import androidx.lifecycle.SavedStateHandle;
 import androidx.lifecycle.ViewModel;
 import androidx.work.ListenableWorker;
 import com.google.errorprone.annotations.CanIgnoreReturnValue;
+import com.worldheart.data.local.HeartDatabase;
+import com.worldheart.data.local.dao.HealthDataDao;
+import com.worldheart.data.local.dao.PredictionResultDao;
 import com.worldheart.data.network.ApiService;
 import com.worldheart.data.repository.AuthRepository;
+import com.worldheart.data.repository.HealthInsightsRepository;
 import com.worldheart.data.repository.HealthRepository;
 import com.worldheart.data.repository.PredictionRepository;
 import com.worldheart.di.AppModule;
 import com.worldheart.di.AppModule_ProvideContextFactory;
+import com.worldheart.di.AppModule_ProvideDatabaseFactory;
+import com.worldheart.di.AppModule_ProvideHealthDataDaoFactory;
+import com.worldheart.di.AppModule_ProvidePredictionResultDaoFactory;
 import com.worldheart.di.NetworkModule;
 import com.worldheart.di.NetworkModule_ProvideApiServiceFactory;
 import com.worldheart.di.NetworkModule_ProvideOkHttpClientFactory;
@@ -30,6 +37,9 @@ import com.worldheart.ui.auth.AuthViewModel_HiltModules_KeyModule_ProvideFactory
 import com.worldheart.ui.auth.LoginActivity;
 import com.worldheart.ui.auth.SignupActivity;
 import com.worldheart.ui.dashboard.DashboardActivity;
+import com.worldheart.ui.history.HealthHistoryActivity;
+import com.worldheart.ui.history.HealthHistoryViewModel;
+import com.worldheart.ui.history.HealthHistoryViewModel_HiltModules_KeyModule_ProvideFactory;
 import com.worldheart.ui.prediction.PredictionActivity;
 import com.worldheart.ui.prediction.PredictionViewModel;
 import com.worldheart.ui.prediction.PredictionViewModel_HiltModules_KeyModule_ProvideFactory;
@@ -418,6 +428,10 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
     }
 
     @Override
+    public void injectHealthHistoryActivity(HealthHistoryActivity healthHistoryActivity) {
+    }
+
+    @Override
     public void injectPredictionActivity(PredictionActivity predictionActivity) {
     }
 
@@ -432,7 +446,7 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
 
     @Override
     public Set<String> getViewModelKeys() {
-      return SetBuilder.<String>newSetBuilder(2).add(AuthViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(PredictionViewModel_HiltModules_KeyModule_ProvideFactory.provide()).build();
+      return SetBuilder.<String>newSetBuilder(3).add(AuthViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(HealthHistoryViewModel_HiltModules_KeyModule_ProvideFactory.provide()).add(PredictionViewModel_HiltModules_KeyModule_ProvideFactory.provide()).build();
     }
 
     @Override
@@ -460,6 +474,8 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
 
     private Provider<AuthViewModel> authViewModelProvider;
 
+    private Provider<HealthHistoryViewModel> healthHistoryViewModelProvider;
+
     private Provider<PredictionViewModel> predictionViewModelProvider;
 
     private ViewModelCImpl(SingletonCImpl singletonCImpl,
@@ -476,12 +492,13 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
     private void initialize(final SavedStateHandle savedStateHandleParam,
         final ViewModelLifecycle viewModelLifecycleParam) {
       this.authViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 0);
-      this.predictionViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 1);
+      this.healthHistoryViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 1);
+      this.predictionViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 2);
     }
 
     @Override
     public Map<String, Provider<ViewModel>> getHiltViewModelMap() {
-      return MapBuilder.<String, Provider<ViewModel>>newMapBuilder(2).put("com.worldheart.ui.auth.AuthViewModel", ((Provider) authViewModelProvider)).put("com.worldheart.ui.prediction.PredictionViewModel", ((Provider) predictionViewModelProvider)).build();
+      return MapBuilder.<String, Provider<ViewModel>>newMapBuilder(3).put("com.worldheart.ui.auth.AuthViewModel", ((Provider) authViewModelProvider)).put("com.worldheart.ui.history.HealthHistoryViewModel", ((Provider) healthHistoryViewModelProvider)).put("com.worldheart.ui.prediction.PredictionViewModel", ((Provider) predictionViewModelProvider)).build();
     }
 
     private static final class SwitchingProvider<T> implements Provider<T> {
@@ -508,7 +525,10 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
           case 0: // com.worldheart.ui.auth.AuthViewModel 
           return (T) new AuthViewModel(singletonCImpl.authRepositoryProvider.get());
 
-          case 1: // com.worldheart.ui.prediction.PredictionViewModel 
+          case 1: // com.worldheart.ui.history.HealthHistoryViewModel 
+          return (T) new HealthHistoryViewModel(singletonCImpl.predictionRepositoryProvider.get(), singletonCImpl.healthInsightsRepositoryProvider.get());
+
+          case 2: // com.worldheart.ui.prediction.PredictionViewModel 
           return (T) new PredictionViewModel(singletonCImpl.heartDiseasePredictorProvider.get(), singletonCImpl.healthRepositoryProvider.get(), singletonCImpl.predictionRepositoryProvider.get());
 
           default: throw new AssertionError(id);
@@ -598,13 +618,21 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
 
     private Provider<AuthRepository> authRepositoryProvider;
 
+    private Provider<HeartDatabase> provideDatabaseProvider;
+
+    private Provider<PredictionResultDao> providePredictionResultDaoProvider;
+
+    private Provider<PredictionRepository> predictionRepositoryProvider;
+
+    private Provider<HealthDataDao> provideHealthDataDaoProvider;
+
+    private Provider<HealthInsightsRepository> healthInsightsRepositoryProvider;
+
     private Provider<Context> provideContextProvider;
 
     private Provider<HeartDiseasePredictor> heartDiseasePredictorProvider;
 
     private Provider<HealthRepository> healthRepositoryProvider;
-
-    private Provider<PredictionRepository> predictionRepositoryProvider;
 
     private SingletonCImpl(ApplicationContextModule applicationContextModuleParam) {
       this.applicationContextModule = applicationContextModuleParam;
@@ -622,10 +650,14 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
       this.provideRetrofitProvider = DoubleCheck.provider(new SwitchingProvider<Retrofit>(singletonCImpl, 2));
       this.provideApiServiceProvider = DoubleCheck.provider(new SwitchingProvider<ApiService>(singletonCImpl, 1));
       this.authRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<AuthRepository>(singletonCImpl, 0));
-      this.provideContextProvider = DoubleCheck.provider(new SwitchingProvider<Context>(singletonCImpl, 5));
-      this.heartDiseasePredictorProvider = DoubleCheck.provider(new SwitchingProvider<HeartDiseasePredictor>(singletonCImpl, 4));
-      this.healthRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<HealthRepository>(singletonCImpl, 6));
-      this.predictionRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<PredictionRepository>(singletonCImpl, 7));
+      this.provideDatabaseProvider = DoubleCheck.provider(new SwitchingProvider<HeartDatabase>(singletonCImpl, 6));
+      this.providePredictionResultDaoProvider = DoubleCheck.provider(new SwitchingProvider<PredictionResultDao>(singletonCImpl, 5));
+      this.predictionRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<PredictionRepository>(singletonCImpl, 4));
+      this.provideHealthDataDaoProvider = DoubleCheck.provider(new SwitchingProvider<HealthDataDao>(singletonCImpl, 8));
+      this.healthInsightsRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<HealthInsightsRepository>(singletonCImpl, 7));
+      this.provideContextProvider = DoubleCheck.provider(new SwitchingProvider<Context>(singletonCImpl, 10));
+      this.heartDiseasePredictorProvider = DoubleCheck.provider(new SwitchingProvider<HeartDiseasePredictor>(singletonCImpl, 9));
+      this.healthRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<HealthRepository>(singletonCImpl, 11));
     }
 
     @Override
@@ -680,17 +712,29 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
           case 3: // okhttp3.OkHttpClient 
           return (T) NetworkModule_ProvideOkHttpClientFactory.provideOkHttpClient();
 
-          case 4: // com.worldheart.ml.HeartDiseasePredictor 
+          case 4: // com.worldheart.data.repository.PredictionRepository 
+          return (T) new PredictionRepository(singletonCImpl.providePredictionResultDaoProvider.get());
+
+          case 5: // com.worldheart.data.local.dao.PredictionResultDao 
+          return (T) AppModule_ProvidePredictionResultDaoFactory.providePredictionResultDao(singletonCImpl.provideDatabaseProvider.get());
+
+          case 6: // com.worldheart.data.local.HeartDatabase 
+          return (T) AppModule_ProvideDatabaseFactory.provideDatabase(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
+
+          case 7: // com.worldheart.data.repository.HealthInsightsRepository 
+          return (T) new HealthInsightsRepository(singletonCImpl.provideHealthDataDaoProvider.get(), singletonCImpl.providePredictionResultDaoProvider.get());
+
+          case 8: // com.worldheart.data.local.dao.HealthDataDao 
+          return (T) AppModule_ProvideHealthDataDaoFactory.provideHealthDataDao(singletonCImpl.provideDatabaseProvider.get());
+
+          case 9: // com.worldheart.ml.HeartDiseasePredictor 
           return (T) new HeartDiseasePredictor(singletonCImpl.provideContextProvider.get());
 
-          case 5: // android.content.Context 
+          case 10: // android.content.Context 
           return (T) AppModule_ProvideContextFactory.provideContext(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
 
-          case 6: // com.worldheart.data.repository.HealthRepository 
-          return (T) new HealthRepository();
-
-          case 7: // com.worldheart.data.repository.PredictionRepository 
-          return (T) new PredictionRepository();
+          case 11: // com.worldheart.data.repository.HealthRepository 
+          return (T) new HealthRepository(singletonCImpl.provideHealthDataDaoProvider.get());
 
           default: throw new AssertionError(id);
         }

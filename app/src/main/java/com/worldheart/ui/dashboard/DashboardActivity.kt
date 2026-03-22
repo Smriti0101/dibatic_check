@@ -9,8 +9,10 @@ import com.worldheart.databinding.ActivityDashboardBinding
 import com.worldheart.ui.auth.LoginActivity
 import com.worldheart.ui.prediction.PredictionActivity
 import com.worldheart.ui.profile.ProfileActivity
+import com.worldheart.ui.history.HealthHistoryActivity
 import com.worldheart.utils.PreferenceManager
 import com.worldheart.utils.showToast
+import com.worldheart.utils.AnalyticsHelper
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -23,6 +25,8 @@ class DashboardActivity : AppCompatActivity() {
         binding = ActivityDashboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        AnalyticsHelper.logScreenView("Dashboard")
+        
         setupToolbar()
         setupButtons()
     }
@@ -34,14 +38,22 @@ class DashboardActivity : AppCompatActivity() {
 
     private fun setupButtons() {
         binding.btnNewPrediction.setOnClickListener {
+            AnalyticsHelper.logUserAction("new_prediction_clicked")
             startActivity(Intent(this, PredictionActivity::class.java))
         }
 
         binding.btnProfile.setOnClickListener {
+            AnalyticsHelper.logUserAction("profile_clicked")
             startActivity(Intent(this, ProfileActivity::class.java))
         }
 
+        binding.btnHistory.setOnClickListener {
+            AnalyticsHelper.logUserAction("history_clicked")
+            startActivity(Intent(this, HealthHistoryActivity::class.java))
+        }
+
         binding.btnLogout.setOnClickListener {
+            AnalyticsHelper.logUserAction("logout_clicked")
             performLogout()
         }
     }

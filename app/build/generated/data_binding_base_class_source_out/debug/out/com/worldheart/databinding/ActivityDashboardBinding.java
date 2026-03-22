@@ -21,6 +21,9 @@ public final class ActivityDashboardBinding implements ViewBinding {
   private final CoordinatorLayout rootView;
 
   @NonNull
+  public final MaterialButton btnHistory;
+
+  @NonNull
   public final MaterialButton btnLogout;
 
   @NonNull
@@ -33,9 +36,11 @@ public final class ActivityDashboardBinding implements ViewBinding {
   public final Toolbar toolbar;
 
   private ActivityDashboardBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull MaterialButton btnLogout, @NonNull MaterialButton btnNewPrediction,
-      @NonNull MaterialButton btnProfile, @NonNull Toolbar toolbar) {
+      @NonNull MaterialButton btnHistory, @NonNull MaterialButton btnLogout,
+      @NonNull MaterialButton btnNewPrediction, @NonNull MaterialButton btnProfile,
+      @NonNull Toolbar toolbar) {
     this.rootView = rootView;
+    this.btnHistory = btnHistory;
     this.btnLogout = btnLogout;
     this.btnNewPrediction = btnNewPrediction;
     this.btnProfile = btnProfile;
@@ -69,6 +74,12 @@ public final class ActivityDashboardBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnHistory;
+      MaterialButton btnHistory = ViewBindings.findChildViewById(rootView, id);
+      if (btnHistory == null) {
+        break missingId;
+      }
+
       id = R.id.btnLogout;
       MaterialButton btnLogout = ViewBindings.findChildViewById(rootView, id);
       if (btnLogout == null) {
@@ -93,8 +104,8 @@ public final class ActivityDashboardBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityDashboardBinding((CoordinatorLayout) rootView, btnLogout, btnNewPrediction,
-          btnProfile, toolbar);
+      return new ActivityDashboardBinding((CoordinatorLayout) rootView, btnHistory, btnLogout,
+          btnNewPrediction, btnProfile, toolbar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

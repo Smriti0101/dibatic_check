@@ -60,11 +60,13 @@
     <color name="white_alpha_90">#E6FFFFFF</color>
     <string name="age">Age</string>
     <string name="all_patients">All Patients</string>
+    <string name="analytics_enabled">Analytics Enabled</string>
     <string name="app_logo">WorldHeart App Logo</string>
     <string name="app_name">WorldHeart</string>
     <string name="app_tagline">AI-Powered Heart Health</string>
     <string name="asymptomatic">Asymptomatic</string>
     <string name="atypical_angina">Atypical Angina</string>
+    <string name="biometric_auth">Biometric Authentication</string>
     <string name="ca">Number of Major Vessels (0-4)</string>
     <string name="cancel">Cancel</string>
     <string name="cd_heart_icon">Heart icon with pulse</string>
@@ -77,8 +79,10 @@
     <string name="close_navigation_menu">Close navigation menu</string>
     <string name="confidence">Confidence</string>
     <string name="confirm_password">Confirm Password</string>
+    <string name="crash_reporting">Crash Reporting</string>
     <string name="create_account">Create Account</string>
     <string name="critical">Critical</string>
+    <string name="dark_mode">Dark Mode</string>
     <string name="dashboard">Dashboard</string>
     <string name="data_saved">Data saved successfully</string>
     <string name="date_of_birth">Date of Birth</string>
@@ -104,12 +108,14 @@
     <string name="error_server">Server error. Please try again later.</string>
     <string name="error_unknown">An unknown error occurred.</string>
     <string name="exercise_induced_angina">Exercise Induced Angina</string>
+    <string name="export_report">Export Report</string>
     <string name="fasting_blood_sugar">Fasting Blood Sugar > 120 mg/dl</string>
     <string name="feature_importance">Key Risk Factors</string>
     <string name="female">Female</string>
     <string name="flat">Flat</string>
     <string name="forgot_password">Forgot Password?</string>
     <string name="gender">Gender</string>
+    <string name="health_history">Health History</string>
     <string name="health_information">Health Information</string>
     <string name="heart_disease_detected">Heart Disease Detected</string>
     <string name="heart_disease_prediction">Heart Disease Prediction</string>
@@ -118,6 +124,7 @@
     <string name="info_model_version">Model version: 1.0.0</string>
     <string name="info_prediction_accuracy">Prediction accuracy: 95.78%</string>
     <string name="info_processing_time">Processing time: %d ms</string>
+    <string name="language">Language</string>
     <string name="left_ventricular_hypertrophy">Left Ventricular Hypertrophy</string>
     <string name="loading">Loading…</string>
     <string name="login">Login</string>
@@ -135,8 +142,10 @@
     <string name="new_prediction">New Prediction</string>
     <string name="no">No</string>
     <string name="no_heart_disease">No Heart Disease</string>
+    <string name="no_history">No prediction history available</string>
     <string name="non_anginal_pain">Non-Anginal Pain</string>
     <string name="normal">Normal</string>
+    <string name="notifications">Notifications</string>
     <string name="ok">OK</string>
     <string name="oldpeak">ST Depression (Oldpeak)</string>
     <string name="open_navigation_menu">Open navigation menu</string>
@@ -171,6 +180,7 @@
     <string name="st_t_abnormality">ST-T Abnormality</string>
     <string name="staff_list">Staff List</string>
     <string name="success">Success</string>
+    <string name="sync_data">Sync Data</string>
     <string name="test_results">Test Results</string>
     <string name="thal">Thalassemia</string>
     <string name="thal_fixed_defect">Fixed Defect</string>

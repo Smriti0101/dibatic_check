@@ -12,6 +12,8 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
@@ -73,6 +75,11 @@
         <!-- Profile Activity -->
         <activity
             android:name="com.worldheart.ui.profile.ProfileActivity"
+            android:exported="false" />
+
+        <!-- Health History Activity -->
+        <activity
+            android:name="com.worldheart.ui.history.HealthHistoryActivity"
             android:exported="false" />
 
         <provider

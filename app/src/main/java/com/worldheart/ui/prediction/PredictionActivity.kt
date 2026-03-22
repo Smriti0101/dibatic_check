@@ -12,6 +12,9 @@ import com.worldheart.data.model.PredictionResponse
 import com.worldheart.databinding.ActivityPredictionBinding
 import com.worldheart.utils.PreferenceManager
 import com.worldheart.utils.showToast
+import com.worldheart.utils.AnalyticsHelper
+import com.worldheart.utils.NotificationHelper
+import com.worldheart.utils.PDFReportGenerator
 import dagger.hilt.android.AndroidEntryPoint
 import timber.log.Timber
 import java.util.Locale
@@ -117,6 +120,20 @@ class PredictionActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
                 is PredictionViewModel.PredictionState.Success -> {
                     showLoading(false)
                     displayPredictionResult(state.response)
+                    AnalyticsHelper.logPrediction(
+                        state.response.prediction.name,
+                        state.response.riskLevel.name,
+                        state.response.probability
+                    )
+                    
+                    // Show notification for high risk
+                    if (state.response.riskLevel == com.worldheart.data.model.RiskLevel.HIGH ||
+                        state.response.riskLevel == com.worldheart.data.model.RiskLevel.CRITICAL) {
+                        NotificationHelper.showHighRiskAlert(
+                            this,
+                            state.response.riskLevel.name
+                        )
+                    }
                 }
                 is PredictionViewModel.PredictionState.Error -> {
                     showLoading(false)

@@ -58,6 +58,11 @@
             android:name=".ui.profile.ProfileActivity"
             android:exported="false" />
         
+        <!-- Health History Activity -->
+        <activity
+            android:name=".ui.history.HealthHistoryActivity"
+            android:exported="false" />
+        
     </application>
 
 </manifest>

@@ -26,6 +26,9 @@ import hilt_aggregated_deps._com_worldheart_ui_auth_AuthViewModel_HiltModules_Ke
 import hilt_aggregated_deps._com_worldheart_ui_auth_LoginActivity_GeneratedInjector;
 import hilt_aggregated_deps._com_worldheart_ui_auth_SignupActivity_GeneratedInjector;
 import hilt_aggregated_deps._com_worldheart_ui_dashboard_DashboardActivity_GeneratedInjector;
+import hilt_aggregated_deps._com_worldheart_ui_history_HealthHistoryActivity_GeneratedInjector;
+import hilt_aggregated_deps._com_worldheart_ui_history_HealthHistoryViewModel_HiltModules_BindsModule;
+import hilt_aggregated_deps._com_worldheart_ui_history_HealthHistoryViewModel_HiltModules_KeyModule;
 import hilt_aggregated_deps._com_worldheart_ui_prediction_PredictionActivity_GeneratedInjector;
 import hilt_aggregated_deps._com_worldheart_ui_prediction_PredictionViewModel_HiltModules_BindsModule;
 import hilt_aggregated_deps._com_worldheart_ui_prediction_PredictionViewModel_HiltModules_KeyModule;
@@ -78,6 +81,9 @@ import hilt_aggregated_deps._dagger_hilt_android_internal_modules_HiltWrapper_Ac
         _com_worldheart_ui_auth_LoginActivity_GeneratedInjector.class,
         _com_worldheart_ui_auth_SignupActivity_GeneratedInjector.class,
         _com_worldheart_ui_dashboard_DashboardActivity_GeneratedInjector.class,
+        _com_worldheart_ui_history_HealthHistoryActivity_GeneratedInjector.class,
+        _com_worldheart_ui_history_HealthHistoryViewModel_HiltModules_BindsModule.class,
+        _com_worldheart_ui_history_HealthHistoryViewModel_HiltModules_KeyModule.class,
         _com_worldheart_ui_prediction_PredictionActivity_GeneratedInjector.class,
         _com_worldheart_ui_prediction_PredictionViewModel_HiltModules_BindsModule.class,
         _com_worldheart_ui_prediction_PredictionViewModel_HiltModules_KeyModule.class,

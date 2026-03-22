@@ -7,6 +7,8 @@ import com.worldheart.ui.auth.AuthViewModel_HiltModules;
 import com.worldheart.ui.auth.LoginActivity_GeneratedInjector;
 import com.worldheart.ui.auth.SignupActivity_GeneratedInjector;
 import com.worldheart.ui.dashboard.DashboardActivity_GeneratedInjector;
+import com.worldheart.ui.history.HealthHistoryActivity_GeneratedInjector;
+import com.worldheart.ui.history.HealthHistoryViewModel_HiltModules;
 import com.worldheart.ui.prediction.PredictionActivity_GeneratedInjector;
 import com.worldheart.ui.prediction.PredictionViewModel_HiltModules;
 import com.worldheart.ui.profile.ProfileActivity_GeneratedInjector;
@@ -154,6 +156,7 @@ public final class WorldHeartApplication_HiltComponents {
   @Subcomponent(
       modules = {
           AuthViewModel_HiltModules.KeyModule.class,
+          HealthHistoryViewModel_HiltModules.KeyModule.class,
           HiltWrapper_ActivityRetainedComponentManager_LifecycleModule.class,
           PredictionViewModel_HiltModules.KeyModule.class,
           ActivityCBuilderModule.class,
@@ -182,6 +185,7 @@ public final class WorldHeartApplication_HiltComponents {
   public abstract static class ActivityC implements LoginActivity_GeneratedInjector,
       SignupActivity_GeneratedInjector,
       DashboardActivity_GeneratedInjector,
+      HealthHistoryActivity_GeneratedInjector,
       PredictionActivity_GeneratedInjector,
       ProfileActivity_GeneratedInjector,
       ActivityComponent,
@@ -198,6 +202,7 @@ public final class WorldHeartApplication_HiltComponents {
   @Subcomponent(
       modules = {
           AuthViewModel_HiltModules.BindsModule.class,
+          HealthHistoryViewModel_HiltModules.BindsModule.class,
           HiltWrapper_HiltViewModelFactory_ViewModelModule.class,
           PredictionViewModel_HiltModules.BindsModule.class
       }

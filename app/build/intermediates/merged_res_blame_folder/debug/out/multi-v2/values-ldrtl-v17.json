@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.worldheart.app-mergeDebugResources-54:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "outputFile": "com.worldheart.app-mergeDebugResources-2:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "/home/aj/.gradle/caches/transforms-3/1d2cced1a6410470a43cfe81dfa77836/transformed/material-1.11.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "source": "/tmp/cursor-sandbox-cache/8f541cb5bba9243d33eab9f6f87caca7/gradle/caches/transforms-3/1d2cced1a6410470a43cfe81dfa77836/transformed/material-1.11.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

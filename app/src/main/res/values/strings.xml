@@ -155,5 +155,21 @@
     <string name="cd_risk_indicator">Risk level indicator</string>
     <string name="cd_voice_toggle">Voice announcement toggle</string>
     <string name="cd_save_button">Save prediction result</string>
+    
+    <!-- Health History -->
+    <string name="health_history">Health History</string>
+    <string name="no_history">No prediction history available</string>
+    <string name="export_report">Export Report</string>
+    <string name="sync_data">Sync Data</string>
+    
+    <!-- Settings -->
+    <string name="dark_mode">Dark Mode</string>
+    <string name="biometric_auth">Biometric Authentication</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Language</string>
+    
+    <!-- Analytics -->
+    <string name="analytics_enabled">Analytics Enabled</string>
+    <string name="crash_reporting">Crash Reporting</string>
 
 </resources>
