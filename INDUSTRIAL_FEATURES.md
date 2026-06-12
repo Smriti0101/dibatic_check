@@ -1,6 +1,6 @@
-# Industrial-Level Features Added to HeartCheck
+# Industrial-Level Features Added to DiaCheck
 
-This document outlines all the industrial-level features that have been added to transform HeartCheck into a production-ready application.
+This document outlines all the industrial-level features that have been added to transform DiaCheck into a production-ready application.
 
 ## 🗄️ Database & Data Persistence
 

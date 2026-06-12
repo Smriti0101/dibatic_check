@@ -1,6 +1,6 @@
-# WorldHeart Android Development Setup on Arch Linux
+# DiaCheck Android Development Setup on Arch Linux
 
-This comprehensive guide will walk you through setting up your Arch Linux machine for Android development with the WorldHeart project.
+This comprehensive guide will walk you through setting up your Arch Linux machine for Android development with the DiaCheck project.
 
 ## Prerequisites
 
@@ -36,11 +36,6 @@ rm -rf yay
 ### Install OpenJDK 17 (Recommended for Android Studio)
 ```bash
 sudo pacman -S jdk17-openjdk
-```
-
-### Install OpenJDK 8 (For legacy Android projects)
-```bash
-sudo pacman -S jdk8-openjdk
 ```
 
 ### Verify Java Installation
@@ -167,49 +162,38 @@ sdkmanager "system-images;android-34;google_apis;x86_64"
 sudo pacman -S git
 ```
 
-### Install Node.js (for React Native projects)
-```bash
-sudo pacman -S nodejs npm
-```
-
 ### Install Python (for build scripts)
 ```bash
 sudo pacman -S python python-pip
 ```
 
-### Install Flutter (Optional)
-```bash
-yay -S flutter
-flutter doctor
-```
-
 ## Step 6: Project Setup
 
-### Clone the WorldHeart Project
+### Clone the Project
 ```bash
 # Create development directory
 mkdir -p ~/Development
 cd ~/Development
 
 # Clone the repository
-git clone https://github.com/your-username/WorldHeart-Android.git
-cd WorldHeart-Android
+git clone https://github.com/your-username/dibatic_check.git
+cd dibatic_check
 ```
 
 ### Configure Project
 ```bash
 # Create local.properties file
-echo 'API_BASE_URL="https://api.worldheart.com/"' > local.properties
-echo 'ML_MODEL_PATH="src/main/assets/models/heart_disease_model.tflite"' >> local.properties
+echo 'API_BASE_URL="https://api.diacheck.com/"' > local.properties
+echo 'ML_MODEL_PATH="src/main/assets/models/diabetes_model.tflite"' >> local.properties
 ```
 
-### Download ML Model
+### Configure ML Model
 ```bash
 # Create assets directory
 mkdir -p app/src/main/assets/models
 
-# Download the ML model (replace with actual download link)
-wget -O app/src/main/assets/models/heart_disease_model.tflite "https://example.com/heart_disease_model.tflite"
+# Place the diabetes_model.tflite file in app/src/main/assets/models/
+# The app will automatically fall back to heuristic predictions if the model is missing.
 ```
 
 ## Step 7: Build and Run
@@ -280,19 +264,6 @@ git config --global user.name "Your Name"
 git config --global user.email "your.email@example.com"
 ```
 
-### Install Additional Development Tools
-```bash
-# Install VS Code (optional)
-yay -S visual-studio-code-bin
-
-# Install Postman for API testing
-yay -S postman-bin
-
-# Install Docker for containerization
-sudo pacman -S docker
-sudo systemctl enable --now docker
-```
-
 ## Step 10: Troubleshooting
 
 ### Common Issues and Solutions
@@ -311,10 +282,7 @@ export _JAVA_AWT_WM_NONREPARENTING=1
 
 #### 2. SDK Manager Issues
 ```bash
-# Run SDK Manager as root for system-wide installation
-sudo sdkmanager --list
-
-# Or use user-specific installation
+# Use user-specific installation
 sdkmanager --sdk_root=$HOME/Android/Sdk --list
 ```
 
@@ -383,12 +351,6 @@ git pull origin main
 ```bash
 # Run lint checks
 ./gradlew lint
-
-# Run code formatting
-./gradlew ktlintFormat
-
-# Run static analysis
-./gradlew detekt
 ```
 
 ### Testing
@@ -397,10 +359,7 @@ git pull origin main
 ./gradlew test
 
 # Run specific test class
-./gradlew test --tests "com.worldheart.ExampleUnitTest"
-
-# Generate coverage report
-./gradlew jacocoTestReport
+./gradlew test --tests "com.worldheart.data.repository.HealthRepositoryTest"
 ```
 
 ## Step 12: Deployment
@@ -430,32 +389,11 @@ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-release-key.
 - [Arch Linux Android Wiki](https://wiki.archlinux.org/title/Android)
 - [Android Studio Documentation](https://developer.android.com/studio)
 
-### Community Resources
-- [Arch Linux Forums](https://bbs.archlinux.org/)
-- [Android Dev Subreddit](https://reddit.com/r/androiddev)
-- [Stack Overflow Android Tag](https://stackoverflow.com/questions/tagged/android)
-
-### Useful Commands Reference
-```bash
-# Android development commands
-android-studio          # Start Android Studio
-adb devices             # List connected devices
-adb logcat              # View device logs
-emulator -avd <name>    # Start emulator
-sdkmanager --list       # List SDK packages
-avdmanager list         # List AVDs
-
-# Build commands
-./gradlew tasks         # List all tasks
-./gradlew build         # Build project
-./gradlew clean         # Clean build
-./gradlew test          # Run tests
-./gradlew installDebug  # Install debug APK
-```
+---
 
 ## Conclusion
 
-You now have a fully configured Arch Linux development environment for the WorldHeart Android project. The setup includes:
+You now have a fully configured Arch Linux development environment for the DiaCheck Android project. The setup includes:
 
 - ✅ Latest JDK and Android Studio
 - ✅ Android SDK with all necessary components
@@ -465,8 +403,6 @@ You now have a fully configured Arch Linux development environment for the World
 
 Next steps:
 1. Open Android Studio
-2. Import the WorldHeart project
+2. Import the `dibatic_check` project
 3. Build and run the app
 4. Start developing!
-
-For any issues or questions, refer to the troubleshooting section or consult the official documentation.

@@ -1,8 +1,8 @@
-# WorldHeart Android App - Quick Reference
+# DiaCheck Android App - Quick Reference
 
 ## Project Structure
 ```
-WorldHeart-Android/
+dibatic_check/
 ├── app/src/main/java/com/worldheart/
 │   ├── ui/                    # Activities and Fragments
 │   ├── data/                  # Models and Repositories
@@ -42,10 +42,10 @@ WorldHeart-Android/
 ./gradlew installDebug
 
 # Run app on connected device
-adb shell am start -n com.worldheart/.ui.auth.LoginActivity
+adb shell am start -n com.worldheart/.ui.splash.SplashActivity
 
 # View logs
-adb logcat -t WorldHeart
+adb logcat | grep -i worldheart
 
 # Clear app data
 adb shell pm clear com.worldheart
@@ -54,9 +54,9 @@ adb shell pm clear com.worldheart
 ## Architecture Components
 
 ### MVVM Pattern
-- **Model**: Data classes and repositories
-- **View**: Activities and Fragments
-- **ViewModel**: Business logic and state management
+- **Model**: Data classes (`HealthData`, `PredictionResponse`) and repositories (`HealthRepository`, `PredictionRepository`)
+- **View**: Activities (`PredictionActivity`, `DashboardActivity`) and layout files
+- **ViewModel**: State management (`PredictionViewModel`)
 
 ### Dependency Injection
 - **Hilt**: For dependency injection
@@ -64,9 +64,8 @@ adb shell pm clear com.worldheart
 - **Scopes**: @Singleton, @ActivityScoped, @FragmentScoped
 
 ### Navigation
-- **Navigation Component**: Single Activity Architecture
-- **NavController**: Navigation between destinations
-- **Safe Args**: Type-safe navigation arguments
+- **Navigation Component**: Single Activity Architecture / Activities navigation
+- **Intent**: Navigation between activities
 
 ## Key Classes
 
@@ -78,7 +77,7 @@ class WorldHeartApplication : Application()
 
 // Main prediction class
 @Singleton
-class HeartDiseasePredictor @Inject constructor(
+class DiabetesPredictor @Inject constructor(
     private val context: Context
 )
 
@@ -87,7 +86,7 @@ class HeartDiseasePredictor @Inject constructor(
 class FeatureProcessor @Inject constructor()
 ```
 
-### ViewModels
+### ViewViewModels
 ```kotlin
 // Authentication
 @HiltViewModel
@@ -98,7 +97,8 @@ class AuthViewModel @Inject constructor(
 // Prediction
 @HiltViewModel
 class PredictionViewModel @Inject constructor(
-    private val heartDiseasePredictor: HeartDiseasePredictor,
+    private val diabetesPredictor: DiabetesPredictor,
+    private val featureProcessor: FeatureProcessor,
     private val healthRepository: HealthRepository,
     private val predictionRepository: PredictionRepository
 ) : ViewModel()
@@ -109,20 +109,19 @@ class PredictionViewModel @Inject constructor(
 ### Health Data
 ```kotlin
 data class HealthData(
+    val id: Long = 0,
     val userId: String,
     val age: Int,
     val gender: Gender,
-    val chestPainType: ChestPainType,
-    val restingBloodPressure: Int,
-    val cholesterol: Int,
-    val fastingBloodSugar: Boolean,
-    val restingEcg: RestingEcg,
-    val maxHeartRate: Int,
-    val exerciseInducedAngina: Boolean,
-    val oldpeak: Double,
-    val slope: Slope,
-    val ca: Int,
-    val thal: Thalassemia
+    val pregnancies: Int,
+    val glucose: Int,
+    val bloodPressure: Int,
+    val skinThickness: Int,
+    val insulin: Int,
+    val bmi: Double,
+    val diabetesPedigreeFunction: Double,
+    val createdAt: Date = Date(),
+    val synced: Boolean = false
 )
 ```
 
@@ -142,24 +141,19 @@ data class PredictionResponse(
 
 ## ML Model Features
 
-### Input Features (13 total)
-1. Age (18-120)
-2. Gender (0=Female, 1=Male)
-3. Chest Pain Type (0-3)
-4. Resting Blood Pressure (70-250)
-5. Cholesterol (100-600)
-6. Fasting Blood Sugar (0/1)
-7. Resting ECG (0-2)
-8. Max Heart Rate (60-220)
-9. Exercise Induced Angina (0/1)
-10. Oldpeak (0.0-10.0)
-11. Slope (0-2)
-12. CA - Major Vessels (0-4)
-13. Thalassemia (0-2)
+### Input Features (8 total)
+1. Pregnancies
+2. Glucose
+3. Blood Pressure
+4. Skin Thickness
+5. Insulin
+6. BMI
+7. Diabetes Pedigree Function
+8. Age
 
 ### Output Classes
-- **0**: No Heart Disease
-- **1**: Heart Disease
+- **0**: Low risk / No Diabetes
+- **1**: Diabetes / Elevated risk
 
 ### Risk Levels
 - **Low**: < 40% probability
@@ -174,12 +168,12 @@ data class PredictionResponse(
 2. **LoginActivity**: User authentication
 3. **SignupActivity**: New user registration
 4. **DashboardActivity**: Main dashboard
-5. **PredictionActivity**: Heart disease prediction
+5. **PredictionActivity**: Diabetes risk assessment
 6. **ProfileActivity**: User profile management
 
 ### Key UI Elements
 - **Medical Dashboard**: Role-based interface
-- **Prediction Forms**: 13-parameter input
+- **Prediction Forms**: 8-parameter input
 - **Results Display**: Risk level and recommendations
 - **Charts**: Health metrics visualization
 - **Navigation Drawer**: Role-based menu
@@ -189,14 +183,13 @@ data class PredictionResponse(
 ### Local Properties
 ```properties
 # API Configuration
-API_BASE_URL="https://api.worldheart.com/"
-ML_MODEL_PATH="src/main/assets/models/heart_disease_model.tflite"
+API_BASE_URL="https://api.diacheck.com/"
+ML_MODEL_PATH="src/main/assets/models/diabetes_model.tflite"
 ```
 
 ### Build Variants
 - **Debug**: Development build with logging
 - **Release**: Production build with optimization
-- **Staging**: Testing build with staging API
 
 ### Dependencies
 ```kotlin
@@ -208,7 +201,6 @@ implementation("com.google.android.material:material:1.11.0")
 // Architecture Components
 implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
 implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.7.0")
-implementation("androidx.navigation:navigation-fragment-ktx:2.7.7")
 
 // ML and Data
 implementation("org.tensorflow:tensorflow-lite:2.14.0")
@@ -225,7 +217,7 @@ kapt("com.google.dagger:hilt-compiler:2.48")
 ```kotlin
 // ViewModel testing
 @Test
-fun `predict heart disease with valid data returns success`() {
+fun `predict diabetes with valid data returns success`() {
     // Test implementation
 }
 
@@ -252,7 +244,7 @@ fun `login with valid credentials navigates to dashboard`() {
 
 ### Memory Management
 - Use `ViewBinding` to avoid memory leaks
-- Clear ML model resources in `onCleared()`
+- Clear ML model resources in `onCleared()` (call `DiabetesPredictor.close()`)
 - Use `Glide` for image loading with caching
 - Implement proper lifecycle management
 
@@ -273,17 +265,16 @@ fun `login with valid credentials navigates to dashboard`() {
 ### Data Protection
 - Encrypt sensitive data with Android Keystore
 - Use HTTPS for all network requests
-- Implement certificate pinning
 - Validate all user inputs
+- Store tokens securely in EncryptedSharedPreferences
 
 ### Code Security
 - Enable ProGuard/R8 obfuscation
 - Remove debug code in release builds
 - Use `@Keep` annotation for required classes
-- Implement root detection
 
 ### Authentication
-- Store tokens securely in SharedPreferences
+- Store tokens securely
 - Implement automatic token refresh
 - Use biometric authentication
 - Implement proper session management
@@ -292,7 +283,7 @@ fun `login with valid credentials navigates to dashboard`() {
 
 ### Common Issues
 1. **ML Model not found**: Check assets folder and path
-2. **API connection failed**: Verify network and certificates
+2. **API connection failed**: Verify network and server status
 3. **Build errors**: Check Gradle dependencies and versions
 4. **Runtime crashes**: Check Logcat for stack traces
 
@@ -305,7 +296,7 @@ fun `login with valid credentials navigates to dashboard`() {
 ### Log Tags
 ```kotlin
 // Use consistent log tags
-private const val TAG = "HeartDiseasePredictor"
+private const val TAG = "DiabetesPredictor"
 private const val TAG = "AuthViewModel"
 private const val TAG = "PredictionActivity"
 ```
@@ -319,9 +310,6 @@ private const val TAG = "PredictionActivity"
 
 # Generate Android App Bundle
 ./gradlew bundleRelease
-
-# Upload to Google Play
-# Use Google Play Console or API
 ```
 
 ### Google Play Store
@@ -331,32 +319,10 @@ private const val TAG = "PredictionActivity"
 4. Set pricing and distribution
 5. Publish to production
 
-### Enterprise Distribution
-1. Build signed APK
-2. Host on internal server
-3. Distribute via MDM
-4. Install on devices
-
-## Support
-
-### Documentation
+### Support
 - [Android Developer Guide](https://developer.android.com/guide)
 - [Kotlin Documentation](https://kotlinlang.org/docs/)
 - [TensorFlow Lite](https://www.tensorflow.org/lite)
-- [Material Design](https://material.io/design/)
-
-### Community
-- Stack Overflow: android, kotlin, tensorflow-lite tags
-- Reddit: r/androiddev
-- GitHub: Issues and discussions
-- Kotlin Slack: #android channel
-
-### Issue Reporting
-1. Check existing issues
-2. Provide detailed description
-3. Include steps to reproduce
-4. Add relevant logs
-5. Specify environment details
 
 ---
 

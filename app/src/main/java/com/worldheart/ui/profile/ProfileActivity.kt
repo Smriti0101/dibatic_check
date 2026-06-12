@@ -8,6 +8,7 @@ import com.worldheart.R
 import com.worldheart.databinding.ActivityProfileBinding
 import com.worldheart.ui.auth.LoginActivity
 import com.worldheart.utils.PreferenceManager
+import com.worldheart.utils.ThemeManager
 import com.worldheart.utils.showToast
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -22,6 +23,7 @@ class ProfileActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         setupUI()
+        setupThemeToggle()
         loadUserData()
     }
 
@@ -36,6 +38,25 @@ class ProfileActivity : AppCompatActivity() {
 
         binding.btnEditProfile.setOnClickListener {
             showToast("Edit profile functionality coming soon")
+        }
+    }
+
+    private fun setupThemeToggle() {
+        when (ThemeManager.getThemeMode(this)) {
+            ThemeManager.ThemeMode.LIGHT -> binding.toggleTheme.check(R.id.btnThemeLight)
+            ThemeManager.ThemeMode.DARK -> binding.toggleTheme.check(R.id.btnThemeDark)
+            ThemeManager.ThemeMode.SYSTEM -> binding.toggleTheme.check(R.id.btnThemeSystem)
+        }
+        binding.toggleTheme.addOnButtonCheckedListener { _, checkedId, isChecked ->
+            if (!isChecked) return@addOnButtonCheckedListener
+            val mode = when (checkedId) {
+                R.id.btnThemeLight -> ThemeManager.ThemeMode.LIGHT
+                R.id.btnThemeDark -> ThemeManager.ThemeMode.DARK
+                else -> ThemeManager.ThemeMode.SYSTEM
+            }
+            if (mode == ThemeManager.getThemeMode(this)) return@addOnButtonCheckedListener
+            ThemeManager.setThemeMode(this, mode)
+            recreate()
         }
     }
 

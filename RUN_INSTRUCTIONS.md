@@ -1,4 +1,4 @@
-# How to Run the WorldHeart Android App
+# How to Run the DiaCheck Android App
 
 ## Prerequisites
 1. **Android phone connected via USB debugging** ✓ (You mentioned this is already done)
@@ -10,7 +10,7 @@
 ```bash
 # Open Android Studio
 # File → Open → Select the project folder:
-# "/home/aj/test/OKComputer_Android App Development"
+# "/home/aj/test/dibatic/v3_HeartCheck/dibatic_check"
 ```
 
 ### Step 2: Wait for Gradle Sync
@@ -42,16 +42,11 @@
 ```bash
 # On Arch Linux:
 sudo pacman -S gradle
-
-# Or install via SDKMAN:
-curl -s "https://get.sdkman.io" | bash
-source "$HOME/.sdkman/bin/sdkman-init.sh"
-sdk install gradle 8.0
 ```
 
 ### Step 2: Create Gradle Wrapper
 ```bash
-cd "/home/aj/test/OKComputer_Android App Development"
+cd "/home/aj/test/dibatic/v3_HeartCheck/dibatic_check"
 gradle wrapper --gradle-version 8.0
 ```
 
@@ -138,16 +133,17 @@ sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 ## What to Expect
 
 When the app runs:
-1. **Splash Screen** (2 seconds) - Shows WorldHeart logo
+1. **Splash Screen** (2 seconds) - Shows DiaCheck logo
 2. **Login Screen** - Email and password fields
 3. **Sign Up** - Tap "Sign Up" to create account
 4. **Dashboard** - After login, you'll see the main dashboard
-5. **Prediction** - Navigate to make heart disease predictions
+5. **Prediction** - Navigate to make diabetes risk predictions
 
-**Note:** The app uses mock data for now, so:
-- Login with any email/password will work
-- Predictions use mock algorithm (ML model file not required)
-- Data is stored in memory (will reset on app restart)
+**Note:**
+- Login with any email/password will work (mock authentication)
+- Predictions use local heuristic algorithms if the ML model is not present
+- Data is securely stored locally in the **Room database**
+- Supports full **Dark Mode** and biometric authentication!
 
 ---
 
@@ -155,7 +151,6 @@ When the app runs:
 
 If you encounter issues:
 1. Check Android Studio's **Build** tab for errors
-2. Check **Logcat** for runtime errors
+2. Check **Logcat** for runtime errors (`adb logcat | grep -i worldheart`)
 3. Verify your phone's Android version is 7.0+ (API 24+)
 4. Make sure USB debugging is enabled and authorized
-

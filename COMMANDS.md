@@ -4,7 +4,7 @@
 
 ### 1. Build the App
 ```bash
-cd "/home/aj/test/OKComputer_Android App Development"
+cd "/home/aj/test/dibatic/v3_HeartCheck/dibatic_check"
 ./gradlew assembleDebug
 ```
 
@@ -104,7 +104,7 @@ adb logcat
 
 ```bash
 # 1. Navigate to project
-cd "/home/aj/test/OKComputer_Android App Development"
+cd "/home/aj/test/dibatic/v3_HeartCheck/dibatic_check"
 
 # 2. Check device is connected
 adb devices
@@ -150,4 +150,3 @@ adb devices
 ```bash
 adb logcat -d | grep AndroidRuntime
 ```
-

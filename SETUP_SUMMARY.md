@@ -1,8 +1,8 @@
-# WorldHeart Android on Arch Linux - Setup Summary
+# DiaCheck Android on Arch Linux - Setup Summary
 
 ## 📋 What You Get
 
-This setup provides a complete Android development environment on Arch Linux for the WorldHeart project, including:
+This setup provides a complete Android development environment on Arch Linux for the DiaCheck project, including:
 
 ### ✅ Core Development Tools
 - **Java Development Kit (JDK) 17** - Latest LTS version for Android development
@@ -11,10 +11,10 @@ This setup provides a complete Android development environment on Arch Linux for
 - **Gradle** - Build system with wrapper for consistent builds
 
 ### ✅ Project-Specific Setup
-- **TensorFlow Lite** - ML framework for heart disease prediction
+- **TensorFlow Lite** - ML framework for diabetes risk prediction
 - **Hilt Dependency Injection** - Modern DI for Android
 - **Material Design 3** - Latest design system
-- **Navigation Component** - Modern navigation architecture
+- **Room Database** - Local storage for offline support
 
 ### ✅ Development Features
 - **Real-time Code Analysis** - Linting and error detection
@@ -25,15 +25,12 @@ This setup provides a complete Android development environment on Arch Linux for
 ### ✅ Quality Assurance
 - **Unit Testing Framework** - JUnit and Mockito
 - **UI Testing** - Espresso for UI automation
-- **Code Coverage** - Jacoco integration
-- **Static Analysis** - Detekt for Kotlin code quality
 
 ## 🚀 Quick Setup Options
 
 ### Option 1: Automated Script (Recommended)
 ```bash
-# Download and run the setup script
-wget https://path-to-script/setup_arch_linux.sh
+# Run the setup script in the project root
 chmod +x setup_arch_linux.sh
 ./setup_arch_linux.sh
 ```
@@ -64,16 +61,13 @@ android-studio
 ### Debugging
 ```bash
 # View device logs
-adb logcat
+adb logcat | grep -i worldheart
 
 # List connected devices
 adb devices
 
 # Install APK
 adb install app/build/outputs/apk/debug/app-debug.apk
-
-# Start emulator
-emulator -avd Pixel_6_API_34
 ```
 
 ### Build Variants
@@ -91,12 +85,12 @@ emulator -avd Pixel_6_API_34
 ## 📁 Project Structure
 
 ```
-WorldHeart-Android/
+dibatic_check/
 ├── app/src/main/
 │   ├── java/com/worldheart/
-│   │   ├── ui/           # Activities and Fragments
+│   │   ├── ui/           # Activities and ViewModels
 │   │   ├── data/         # Models and repositories
-│   │   ├── ml/           # Machine learning components
+│   │   ├── ml/           # Machine learning components (DiabetesPredictor.kt)
 │   │   └── utils/        # Utility classes
 │   ├── res/              # UI resources (layouts, drawables)
 │   └── assets/           # ML model and static files
@@ -104,12 +98,12 @@ WorldHeart-Android/
 └── local.properties      # Local configuration (API keys, paths)
 ```
 
-## 🎯 Key Features of WorldHeart App
+## 🎯 Key Features of DiaCheck App
 
 ### Machine Learning
-- **95.78% Accuracy** - State-of-the-art prediction accuracy
+- **High Accuracy** - Optimized predictions using the Pima Indians dataset metrics
 - **Real-time Processing** - On-device inference with TensorFlow Lite
-- **13 Health Parameters** - Comprehensive health data analysis
+- **8 Health Parameters** - Core measurements (glucose, BMI, age, pregnancies, blood pressure, skin thickness, insulin, pedigree function)
 - **Risk Classification** - Low, Medium, High, Critical risk levels
 
 ### User Interface
@@ -119,9 +113,8 @@ WorldHeart-Android/
 - **Dark Mode Support** - System-aware theme switching
 
 ### Security
-- **JWT Authentication** - Secure token-based authentication
+- **Secure Authentication** - JWT token-based authentication
 - **Data Encryption** - AES-256 encryption for sensitive data
-- **Certificate Pinning** - Network security against MITM attacks
 - **Biometric Support** - Fingerprint/Face unlock integration
 
 ### Architecture
@@ -171,7 +164,7 @@ WorldHeart-Android/
 ## 🎉 Next Steps
 
 1. **Start Android Studio**: `android-studio`
-2. **Import Project**: File → Open → Select WorldHeart-Android directory
+2. **Import Project**: File → Open → Select `dibatic_check` directory
 3. **Build Project**: Wait for Gradle sync and build
 4. **Run App**: Click Run button or use `Ctrl+F10`
 5. **Start Developing**: Make changes and see them in action!
@@ -186,29 +179,13 @@ WorldHeart-Android/
 
 ### Code Quality
 - **Kotlin Coding Conventions** - Follow official Kotlin style guide
-- **Android Best Practices** - Follow Android development guidelines
-- **Testing** - Maintain minimum 80% code coverage
-- **Documentation** - Document public APIs and complex logic
-
-## 📞 Support
-
-### Getting Help
-- **Documentation**: Check the comprehensive guides provided
-- **Issues**: Report bugs in the project repository
-- **Community**: Join Android development communities
-- **Forums**: Arch Linux and Android development forums
-
-### Useful Resources
-- [Android Developer Documentation](https://developer.android.com/)
-- [Arch Linux Wiki - Android](https://wiki.archlinux.org/title/Android)
-- [Kotlin Documentation](https://kotlinlang.org/docs/)
-- [TensorFlow Lite Documentation](https://www.tensorflow.org/lite)
+- **Testing** - Maintain comprehensive unit test coverage
 
 ---
 
 ## 🏆 Success!
 
-You now have a complete Android development environment on Arch Linux ready for the WorldHeart project. The setup includes:
+You now have a complete Android development environment on Arch Linux ready for the DiaCheck project. The setup includes:
 
 - ✅ Modern development tools and IDE
 - ✅ Complete Android SDK and build system
@@ -216,7 +193,7 @@ You now have a complete Android development environment on Arch Linux ready for 
 - ✅ Security and testing frameworks
 - ✅ Comprehensive documentation
 
-**Ready to start building the future of cardiovascular health prediction!** 🫀
+**Ready to start building the future of diabetes risk prediction!** 🩺
 
 ---
 

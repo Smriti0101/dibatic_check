@@ -14,7 +14,7 @@ import com.worldheart.data.model.User
 
 @Database(
     entities = [User::class, HealthData::class, PredictionResult::class],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 @TypeConverters(Converters::class)
@@ -28,7 +28,7 @@ abstract class HeartDatabase : RoomDatabase() {
         @Volatile
         private var INSTANCE: HeartDatabase? = null
         
-        private const val DATABASE_NAME = "heart_database"
+        private const val DATABASE_NAME = "health_database"
         
         fun getDatabase(context: Context): HeartDatabase {
             return INSTANCE ?: synchronized(this) {

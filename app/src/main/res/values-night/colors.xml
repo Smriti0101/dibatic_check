@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0D150F</color>
+    <color name="surface">#162219</color>
+    <color name="background_dark">#080C09</color>
+    <color name="surface_dark">#1E2C22</color>
+
+    <color name="text_primary">#E8F5E9</color>
+    <color name="text_secondary">#A5D6A7</color>
+    <color name="text_hint">#7A9A7E</color>
+    <color name="text_on_background">#E8F5E9</color>
+
+    <color name="white_alpha_90">#E62A3329</color>
+
+    <color name="gray_100">#1E2C22</color>
+    <color name="gray_200">#243529</color>
+    <color name="gray_300">#2F4334</color>
+    <color name="gray_400">#3D5640</color>
+
+    <color name="primary_light">#2A402E</color>
+
+    <color name="chart_background">#162219</color>
+    <color name="chart_grid">#2F4334</color>
+
+    <color name="gradient_start">#2E4A32</color>
+    <color name="gradient_center">#1E3A24</color>
+    <color name="gradient_end">#0F2515</color>
+
+    <color name="gradient_hero_start">#33691E</color>
+    <color name="gradient_hero_end">#0D150F</color>
+</resources>

@@ -37,9 +37,9 @@
         <item name="cardViewStyle">@style/Widget.WorldHeart.CardView</item>
     </style>
 
-    <!-- Light Theme -->
+    <!-- Light Theme — status bar matches dark green primary; use light (white) status icons -->
     <style name="Theme.WorldHeart.Light" parent="Theme.WorldHeart">
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <!-- Dark Theme -->
@@ -178,7 +178,7 @@
 
     <!-- Custom Snackbar Style -->
     <style name="Widget.WorldHeart.Snackbar" parent="Widget.MaterialComponents.Snackbar">
-        <item name="android:background">@color/primary_dark</item>
+        <item name="android:background">@color/primary</item>
         <item name="android:textColor">@color/white</item>
     </style>
 

@@ -3,7 +3,8 @@ package com.worldheart.ui.prediction;
 
 import com.worldheart.data.repository.HealthRepository;
 import com.worldheart.data.repository.PredictionRepository;
-import com.worldheart.ml.HeartDiseasePredictor;
+import com.worldheart.ml.DiabetesPredictor;
+import com.worldheart.ml.FeatureProcessor;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.Factory;
 import dagger.internal.QualifierMetadata;
@@ -20,34 +21,40 @@ import javax.inject.Provider;
     "KotlinInternalInJava"
 })
 public final class PredictionViewModel_Factory implements Factory<PredictionViewModel> {
-  private final Provider<HeartDiseasePredictor> heartDiseasePredictorProvider;
+  private final Provider<DiabetesPredictor> diabetesPredictorProvider;
+
+  private final Provider<FeatureProcessor> featureProcessorProvider;
 
   private final Provider<HealthRepository> healthRepositoryProvider;
 
   private final Provider<PredictionRepository> predictionRepositoryProvider;
 
-  public PredictionViewModel_Factory(Provider<HeartDiseasePredictor> heartDiseasePredictorProvider,
+  public PredictionViewModel_Factory(Provider<DiabetesPredictor> diabetesPredictorProvider,
+      Provider<FeatureProcessor> featureProcessorProvider,
       Provider<HealthRepository> healthRepositoryProvider,
       Provider<PredictionRepository> predictionRepositoryProvider) {
-    this.heartDiseasePredictorProvider = heartDiseasePredictorProvider;
+    this.diabetesPredictorProvider = diabetesPredictorProvider;
+    this.featureProcessorProvider = featureProcessorProvider;
     this.healthRepositoryProvider = healthRepositoryProvider;
     this.predictionRepositoryProvider = predictionRepositoryProvider;
   }
 
   @Override
   public PredictionViewModel get() {
-    return newInstance(heartDiseasePredictorProvider.get(), healthRepositoryProvider.get(), predictionRepositoryProvider.get());
+    return newInstance(diabetesPredictorProvider.get(), featureProcessorProvider.get(), healthRepositoryProvider.get(), predictionRepositoryProvider.get());
   }
 
   public static PredictionViewModel_Factory create(
-      Provider<HeartDiseasePredictor> heartDiseasePredictorProvider,
+      Provider<DiabetesPredictor> diabetesPredictorProvider,
+      Provider<FeatureProcessor> featureProcessorProvider,
       Provider<HealthRepository> healthRepositoryProvider,
       Provider<PredictionRepository> predictionRepositoryProvider) {
-    return new PredictionViewModel_Factory(heartDiseasePredictorProvider, healthRepositoryProvider, predictionRepositoryProvider);
+    return new PredictionViewModel_Factory(diabetesPredictorProvider, featureProcessorProvider, healthRepositoryProvider, predictionRepositoryProvider);
   }
 
-  public static PredictionViewModel newInstance(HeartDiseasePredictor heartDiseasePredictor,
-      HealthRepository healthRepository, PredictionRepository predictionRepository) {
-    return new PredictionViewModel(heartDiseasePredictor, healthRepository, predictionRepository);
+  public static PredictionViewModel newInstance(DiabetesPredictor diabetesPredictor,
+      FeatureProcessor featureProcessor, HealthRepository healthRepository,
+      PredictionRepository predictionRepository) {
+    return new PredictionViewModel(diabetesPredictor, featureProcessor, healthRepository, predictionRepository);
   }
 }

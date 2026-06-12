@@ -7,17 +7,15 @@ import android.view.ViewGroup;
 import android.widget.ProgressBar;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
-import android.widget.Spinner;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.widget.Toolbar;
-import androidx.cardview.widget.CardView;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.google.android.material.button.MaterialButton;
-import com.google.android.material.switchmaterial.SwitchMaterial;
+import com.google.android.material.card.MaterialCardView;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 import com.worldheart.R;
@@ -33,25 +31,31 @@ public final class ActivityPredictionBinding implements ViewBinding {
   public final MaterialButton btnPredict;
 
   @NonNull
-  public final CardView cardResult;
+  public final MaterialCardView cardResult;
 
   @NonNull
   public final TextInputEditText etAge;
 
   @NonNull
-  public final TextInputEditText etCa;
+  public final TextInputEditText etBloodPressure;
 
   @NonNull
-  public final TextInputEditText etCholesterol;
+  public final TextInputEditText etBmi;
 
   @NonNull
-  public final TextInputEditText etMaxHeartRate;
+  public final TextInputEditText etDiabetesPedigree;
 
   @NonNull
-  public final TextInputEditText etOldpeak;
+  public final TextInputEditText etGlucose;
 
   @NonNull
-  public final TextInputEditText etRestingBp;
+  public final TextInputEditText etInsulin;
+
+  @NonNull
+  public final TextInputEditText etPregnancies;
+
+  @NonNull
+  public final TextInputEditText etSkinThickness;
 
   @NonNull
   public final ProgressBar progressBar;
@@ -69,52 +73,28 @@ public final class ActivityPredictionBinding implements ViewBinding {
   public final RadioGroup rgGender;
 
   @NonNull
-  public final Spinner spinnerChestPainType;
-
-  @NonNull
-  public final Spinner spinnerRestingEcg;
-
-  @NonNull
-  public final Spinner spinnerSlope;
-
-  @NonNull
-  public final Spinner spinnerThal;
-
-  @NonNull
-  public final SwitchMaterial switchExerciseAngina;
-
-  @NonNull
-  public final SwitchMaterial switchFastingBloodSugar;
-
-  @NonNull
   public final TextInputLayout tilAge;
 
   @NonNull
-  public final TextInputLayout tilCa;
+  public final TextInputLayout tilBloodPressure;
 
   @NonNull
-  public final TextInputLayout tilChestPainType;
+  public final TextInputLayout tilBmi;
 
   @NonNull
-  public final TextInputLayout tilCholesterol;
+  public final TextInputLayout tilDiabetesPedigree;
 
   @NonNull
-  public final TextInputLayout tilMaxHeartRate;
+  public final TextInputLayout tilGlucose;
 
   @NonNull
-  public final TextInputLayout tilOldpeak;
+  public final TextInputLayout tilInsulin;
 
   @NonNull
-  public final TextInputLayout tilRestingBp;
+  public final TextInputLayout tilPregnancies;
 
   @NonNull
-  public final TextInputLayout tilRestingEcg;
-
-  @NonNull
-  public final TextInputLayout tilSlope;
-
-  @NonNull
-  public final TextInputLayout tilThal;
+  public final TextInputLayout tilSkinThickness;
 
   @NonNull
   public final Toolbar toolbar;
@@ -132,52 +112,43 @@ public final class ActivityPredictionBinding implements ViewBinding {
   public final TextView tvRiskLevel;
 
   private ActivityPredictionBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull MaterialButton btnPredict, @NonNull CardView cardResult,
-      @NonNull TextInputEditText etAge, @NonNull TextInputEditText etCa,
-      @NonNull TextInputEditText etCholesterol, @NonNull TextInputEditText etMaxHeartRate,
-      @NonNull TextInputEditText etOldpeak, @NonNull TextInputEditText etRestingBp,
+      @NonNull MaterialButton btnPredict, @NonNull MaterialCardView cardResult,
+      @NonNull TextInputEditText etAge, @NonNull TextInputEditText etBloodPressure,
+      @NonNull TextInputEditText etBmi, @NonNull TextInputEditText etDiabetesPedigree,
+      @NonNull TextInputEditText etGlucose, @NonNull TextInputEditText etInsulin,
+      @NonNull TextInputEditText etPregnancies, @NonNull TextInputEditText etSkinThickness,
       @NonNull ProgressBar progressBar, @NonNull RadioButton rbFemale, @NonNull RadioButton rbMale,
-      @NonNull RadioButton rbOther, @NonNull RadioGroup rgGender,
-      @NonNull Spinner spinnerChestPainType, @NonNull Spinner spinnerRestingEcg,
-      @NonNull Spinner spinnerSlope, @NonNull Spinner spinnerThal,
-      @NonNull SwitchMaterial switchExerciseAngina, @NonNull SwitchMaterial switchFastingBloodSugar,
-      @NonNull TextInputLayout tilAge, @NonNull TextInputLayout tilCa,
-      @NonNull TextInputLayout tilChestPainType, @NonNull TextInputLayout tilCholesterol,
-      @NonNull TextInputLayout tilMaxHeartRate, @NonNull TextInputLayout tilOldpeak,
-      @NonNull TextInputLayout tilRestingBp, @NonNull TextInputLayout tilRestingEcg,
-      @NonNull TextInputLayout tilSlope, @NonNull TextInputLayout tilThal, @NonNull Toolbar toolbar,
+      @NonNull RadioButton rbOther, @NonNull RadioGroup rgGender, @NonNull TextInputLayout tilAge,
+      @NonNull TextInputLayout tilBloodPressure, @NonNull TextInputLayout tilBmi,
+      @NonNull TextInputLayout tilDiabetesPedigree, @NonNull TextInputLayout tilGlucose,
+      @NonNull TextInputLayout tilInsulin, @NonNull TextInputLayout tilPregnancies,
+      @NonNull TextInputLayout tilSkinThickness, @NonNull Toolbar toolbar,
       @NonNull TextView tvPrediction, @NonNull TextView tvProbability,
       @NonNull TextView tvRecommendations, @NonNull TextView tvRiskLevel) {
     this.rootView = rootView;
     this.btnPredict = btnPredict;
     this.cardResult = cardResult;
     this.etAge = etAge;
-    this.etCa = etCa;
-    this.etCholesterol = etCholesterol;
-    this.etMaxHeartRate = etMaxHeartRate;
-    this.etOldpeak = etOldpeak;
-    this.etRestingBp = etRestingBp;
+    this.etBloodPressure = etBloodPressure;
+    this.etBmi = etBmi;
+    this.etDiabetesPedigree = etDiabetesPedigree;
+    this.etGlucose = etGlucose;
+    this.etInsulin = etInsulin;
+    this.etPregnancies = etPregnancies;
+    this.etSkinThickness = etSkinThickness;
     this.progressBar = progressBar;
     this.rbFemale = rbFemale;
     this.rbMale = rbMale;
     this.rbOther = rbOther;
     this.rgGender = rgGender;
-    this.spinnerChestPainType = spinnerChestPainType;
-    this.spinnerRestingEcg = spinnerRestingEcg;
-    this.spinnerSlope = spinnerSlope;
-    this.spinnerThal = spinnerThal;
-    this.switchExerciseAngina = switchExerciseAngina;
-    this.switchFastingBloodSugar = switchFastingBloodSugar;
     this.tilAge = tilAge;
-    this.tilCa = tilCa;
-    this.tilChestPainType = tilChestPainType;
-    this.tilCholesterol = tilCholesterol;
-    this.tilMaxHeartRate = tilMaxHeartRate;
-    this.tilOldpeak = tilOldpeak;
-    this.tilRestingBp = tilRestingBp;
-    this.tilRestingEcg = tilRestingEcg;
-    this.tilSlope = tilSlope;
-    this.tilThal = tilThal;
+    this.tilBloodPressure = tilBloodPressure;
+    this.tilBmi = tilBmi;
+    this.tilDiabetesPedigree = tilDiabetesPedigree;
+    this.tilGlucose = tilGlucose;
+    this.tilInsulin = tilInsulin;
+    this.tilPregnancies = tilPregnancies;
+    this.tilSkinThickness = tilSkinThickness;
     this.toolbar = toolbar;
     this.tvPrediction = tvPrediction;
     this.tvProbability = tvProbability;
@@ -219,7 +190,7 @@ public final class ActivityPredictionBinding implements ViewBinding {
       }
 
       id = R.id.cardResult;
-      CardView cardResult = ViewBindings.findChildViewById(rootView, id);
+      MaterialCardView cardResult = ViewBindings.findChildViewById(rootView, id);
       if (cardResult == null) {
         break missingId;
       }
@@ -230,33 +201,45 @@ public final class ActivityPredictionBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.etCa;
-      TextInputEditText etCa = ViewBindings.findChildViewById(rootView, id);
-      if (etCa == null) {
+      id = R.id.etBloodPressure;
+      TextInputEditText etBloodPressure = ViewBindings.findChildViewById(rootView, id);
+      if (etBloodPressure == null) {
         break missingId;
       }
 
-      id = R.id.etCholesterol;
-      TextInputEditText etCholesterol = ViewBindings.findChildViewById(rootView, id);
-      if (etCholesterol == null) {
+      id = R.id.etBmi;
+      TextInputEditText etBmi = ViewBindings.findChildViewById(rootView, id);
+      if (etBmi == null) {
         break missingId;
       }
 
-      id = R.id.etMaxHeartRate;
-      TextInputEditText etMaxHeartRate = ViewBindings.findChildViewById(rootView, id);
-      if (etMaxHeartRate == null) {
+      id = R.id.etDiabetesPedigree;
+      TextInputEditText etDiabetesPedigree = ViewBindings.findChildViewById(rootView, id);
+      if (etDiabetesPedigree == null) {
         break missingId;
       }
 
-      id = R.id.etOldpeak;
-      TextInputEditText etOldpeak = ViewBindings.findChildViewById(rootView, id);
-      if (etOldpeak == null) {
+      id = R.id.etGlucose;
+      TextInputEditText etGlucose = ViewBindings.findChildViewById(rootView, id);
+      if (etGlucose == null) {
         break missingId;
       }
 
-      id = R.id.etRestingBp;
-      TextInputEditText etRestingBp = ViewBindings.findChildViewById(rootView, id);
-      if (etRestingBp == null) {
+      id = R.id.etInsulin;
+      TextInputEditText etInsulin = ViewBindings.findChildViewById(rootView, id);
+      if (etInsulin == null) {
+        break missingId;
+      }
+
+      id = R.id.etPregnancies;
+      TextInputEditText etPregnancies = ViewBindings.findChildViewById(rootView, id);
+      if (etPregnancies == null) {
+        break missingId;
+      }
+
+      id = R.id.etSkinThickness;
+      TextInputEditText etSkinThickness = ViewBindings.findChildViewById(rootView, id);
+      if (etSkinThickness == null) {
         break missingId;
       }
 
@@ -290,99 +273,51 @@ public final class ActivityPredictionBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.spinnerChestPainType;
-      Spinner spinnerChestPainType = ViewBindings.findChildViewById(rootView, id);
-      if (spinnerChestPainType == null) {
-        break missingId;
-      }
-
-      id = R.id.spinnerRestingEcg;
-      Spinner spinnerRestingEcg = ViewBindings.findChildViewById(rootView, id);
-      if (spinnerRestingEcg == null) {
-        break missingId;
-      }
-
-      id = R.id.spinnerSlope;
-      Spinner spinnerSlope = ViewBindings.findChildViewById(rootView, id);
-      if (spinnerSlope == null) {
-        break missingId;
-      }
-
-      id = R.id.spinnerThal;
-      Spinner spinnerThal = ViewBindings.findChildViewById(rootView, id);
-      if (spinnerThal == null) {
-        break missingId;
-      }
-
-      id = R.id.switchExerciseAngina;
-      SwitchMaterial switchExerciseAngina = ViewBindings.findChildViewById(rootView, id);
-      if (switchExerciseAngina == null) {
-        break missingId;
-      }
-
-      id = R.id.switchFastingBloodSugar;
-      SwitchMaterial switchFastingBloodSugar = ViewBindings.findChildViewById(rootView, id);
-      if (switchFastingBloodSugar == null) {
-        break missingId;
-      }
-
       id = R.id.tilAge;
       TextInputLayout tilAge = ViewBindings.findChildViewById(rootView, id);
       if (tilAge == null) {
         break missingId;
       }
 
-      id = R.id.tilCa;
-      TextInputLayout tilCa = ViewBindings.findChildViewById(rootView, id);
-      if (tilCa == null) {
+      id = R.id.tilBloodPressure;
+      TextInputLayout tilBloodPressure = ViewBindings.findChildViewById(rootView, id);
+      if (tilBloodPressure == null) {
         break missingId;
       }
 
-      id = R.id.tilChestPainType;
-      TextInputLayout tilChestPainType = ViewBindings.findChildViewById(rootView, id);
-      if (tilChestPainType == null) {
+      id = R.id.tilBmi;
+      TextInputLayout tilBmi = ViewBindings.findChildViewById(rootView, id);
+      if (tilBmi == null) {
         break missingId;
       }
 
-      id = R.id.tilCholesterol;
-      TextInputLayout tilCholesterol = ViewBindings.findChildViewById(rootView, id);
-      if (tilCholesterol == null) {
+      id = R.id.tilDiabetesPedigree;
+      TextInputLayout tilDiabetesPedigree = ViewBindings.findChildViewById(rootView, id);
+      if (tilDiabetesPedigree == null) {
         break missingId;
       }
 
-      id = R.id.tilMaxHeartRate;
-      TextInputLayout tilMaxHeartRate = ViewBindings.findChildViewById(rootView, id);
-      if (tilMaxHeartRate == null) {
+      id = R.id.tilGlucose;
+      TextInputLayout tilGlucose = ViewBindings.findChildViewById(rootView, id);
+      if (tilGlucose == null) {
         break missingId;
       }
 
-      id = R.id.tilOldpeak;
-      TextInputLayout tilOldpeak = ViewBindings.findChildViewById(rootView, id);
-      if (tilOldpeak == null) {
+      id = R.id.tilInsulin;
+      TextInputLayout tilInsulin = ViewBindings.findChildViewById(rootView, id);
+      if (tilInsulin == null) {
         break missingId;
       }
 
-      id = R.id.tilRestingBp;
-      TextInputLayout tilRestingBp = ViewBindings.findChildViewById(rootView, id);
-      if (tilRestingBp == null) {
+      id = R.id.tilPregnancies;
+      TextInputLayout tilPregnancies = ViewBindings.findChildViewById(rootView, id);
+      if (tilPregnancies == null) {
         break missingId;
       }
 
-      id = R.id.tilRestingEcg;
-      TextInputLayout tilRestingEcg = ViewBindings.findChildViewById(rootView, id);
-      if (tilRestingEcg == null) {
-        break missingId;
-      }
-
-      id = R.id.tilSlope;
-      TextInputLayout tilSlope = ViewBindings.findChildViewById(rootView, id);
-      if (tilSlope == null) {
-        break missingId;
-      }
-
-      id = R.id.tilThal;
-      TextInputLayout tilThal = ViewBindings.findChildViewById(rootView, id);
-      if (tilThal == null) {
+      id = R.id.tilSkinThickness;
+      TextInputLayout tilSkinThickness = ViewBindings.findChildViewById(rootView, id);
+      if (tilSkinThickness == null) {
         break missingId;
       }
 
@@ -417,12 +352,10 @@ public final class ActivityPredictionBinding implements ViewBinding {
       }
 
       return new ActivityPredictionBinding((CoordinatorLayout) rootView, btnPredict, cardResult,
-          etAge, etCa, etCholesterol, etMaxHeartRate, etOldpeak, etRestingBp, progressBar, rbFemale,
-          rbMale, rbOther, rgGender, spinnerChestPainType, spinnerRestingEcg, spinnerSlope,
-          spinnerThal, switchExerciseAngina, switchFastingBloodSugar, tilAge, tilCa,
-          tilChestPainType, tilCholesterol, tilMaxHeartRate, tilOldpeak, tilRestingBp,
-          tilRestingEcg, tilSlope, tilThal, toolbar, tvPrediction, tvProbability, tvRecommendations,
-          tvRiskLevel);
+          etAge, etBloodPressure, etBmi, etDiabetesPedigree, etGlucose, etInsulin, etPregnancies,
+          etSkinThickness, progressBar, rbFemale, rbMale, rbOther, rgGender, tilAge,
+          tilBloodPressure, tilBmi, tilDiabetesPedigree, tilGlucose, tilInsulin, tilPregnancies,
+          tilSkinThickness, toolbar, tvPrediction, tvProbability, tvRecommendations, tvRiskLevel);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

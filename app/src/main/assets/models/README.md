@@ -1,20 +1,17 @@
-# ML Model Directory
+# ML model directory
 
 Place your TensorFlow Lite model file here:
 
-- **File name**: `heart_disease_model.tflite`
-- **Location**: `app/src/main/assets/models/heart_disease_model.tflite`
+- **File name**: `diabetes_model.tflite`
+- **Location**: `app/src/main/assets/models/diabetes_model.tflite`
 
-## Model Requirements
+## Model requirements
 
-- Format: TensorFlow Lite (.tflite)
-- Input: 13 features (age, gender, chest pain type, etc.)
-- Output: 2 classes (Heart Disease / No Heart Disease)
-- Size: Optimized for mobile deployment
+- Format: TensorFlow Lite (`.tflite`)
+- Input: 8 float features in this order:  
+  `pregnancies`, `glucose`, `bloodPressure`, `skinThickness`, `insulin`, `bmi`, `diabetesPedigreeFunction`, `age`  
+  (same ordering as the classic Pima Indians diabetes dataset.)
+- Output: 2 values (e.g. logits or probabilities for **no diabetes** vs **diabetes**). The app picks the larger value as the predicted class.
+- Training/export: ensure input scale matches what you used during training (raw counts vs normalized).
 
-## Download Model
-
-If you have a model file, place it in this directory. The app will automatically use it for predictions.
-
-If no model is found, the app will use mock predictions for demonstration purposes.
-
+If no model file is present, the app uses a built-in heuristic scorer for demonstration only—not for clinical use.

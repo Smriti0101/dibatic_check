@@ -8,7 +8,8 @@ import com.worldheart.data.model.HealthData
 import com.worldheart.data.model.PredictionResponse
 import com.worldheart.data.repository.HealthRepository
 import com.worldheart.data.repository.PredictionRepository
-import com.worldheart.ml.HeartDiseasePredictor
+import com.worldheart.ml.DiabetesPredictor
+import com.worldheart.ml.FeatureProcessor
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.launch
 import timber.log.Timber
@@ -16,7 +17,8 @@ import javax.inject.Inject
 
 @HiltViewModel
 class PredictionViewModel @Inject constructor(
-    private val heartDiseasePredictor: HeartDiseasePredictor,
+    private val diabetesPredictor: DiabetesPredictor,
+    private val featureProcessor: FeatureProcessor,
     private val healthRepository: HealthRepository,
     private val predictionRepository: PredictionRepository
 ) : ViewModel() {
@@ -40,35 +42,29 @@ class PredictionViewModel @Inject constructor(
         _predictionState.value = PredictionState.Idle
     }
 
-    fun predictHeartDisease(healthData: HealthData) {
+    fun predictDiabetes(healthData: HealthData) {
         viewModelScope.launch {
             try {
                 _predictionState.value = PredictionState.Loading
-                
-                // Validate input data
+
                 if (!validateHealthData(healthData)) {
                     _predictionState.value = PredictionState.Error("Invalid health data")
                     return@launch
                 }
 
-                // Process features
-                val healthMetrics = com.worldheart.ml.FeatureProcessor().processHealthData(healthData)
-                
-                // Run prediction
-                val predictionResponse = heartDiseasePredictor.predict(healthMetrics)
-                
-                // Save health data and prediction result
+                val healthMetrics = featureProcessor.processHealthData(healthData)
+                val predictionResponse = diabetesPredictor.predict(healthMetrics)
+
                 val savedHealthData = healthRepository.saveHealthData(healthData)
                 predictionRepository.savePredictionResult(
                     predictionResponse,
                     savedHealthData.id
                 )
-                
+
                 currentPrediction = predictionResponse
                 _predictionState.value = PredictionState.Success(predictionResponse)
-                
+
                 Timber.d("Prediction completed successfully: ${predictionResponse.prediction}")
-                
             } catch (e: Exception) {
                 _predictionState.value = PredictionState.Error("Prediction failed: ${e.message}")
                 Timber.e(e, "Prediction error")
@@ -100,7 +96,7 @@ class PredictionViewModel @Inject constructor(
 
     private fun validateHealthData(healthData: HealthData): Boolean {
         return try {
-            val validationResult = com.worldheart.ml.FeatureProcessor().validateInputs(healthData)
+            val validationResult = featureProcessor.validateInputs(healthData)
             if (!validationResult.isValid) {
                 Timber.e("Health data validation failed: ${validationResult.errors}")
                 return false
@@ -113,7 +109,6 @@ class PredictionViewModel @Inject constructor(
     }
 
     fun updateGender(gender: String) {
-        // Update gender in ViewModel state if needed
         Timber.d("Gender updated: $gender")
     }
 
@@ -125,7 +120,7 @@ class PredictionViewModel @Inject constructor(
     override fun onCleared() {
         super.onCleared()
         try {
-            heartDiseasePredictor.close()
+            diabetesPredictor.close()
         } catch (e: Exception) {
             Timber.e(e, "Error closing predictor")
         }

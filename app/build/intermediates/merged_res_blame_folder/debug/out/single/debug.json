@@ -1,142 +1,182 @@
 [
     {
-        "merged": "com.worldheart.app-merged_res-4:/xml_data_extraction_rules.xml.flat",
-        "source": "com.worldheart.app-main-6:/xml/data_extraction_rules.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_nav_item_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/nav_item_background.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_radio_button_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/radio_button_color_state.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_switch_track_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/switch_track_color_state.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_bottom_sheet_background.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/bottom_sheet_background.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_profile.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_profile.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_nav_item_background.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/nav_item_background.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_lock.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_lock.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_role_badge.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/role_badge.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/mipmap-mdpi_ic_launcher_round.xml.flat",
-        "source": "com.worldheart.app-main-6:/mipmap-mdpi/ic_launcher_round.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_dashboard.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_dashboard.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_circle_background.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/circle_background.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_chip_text_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/chip_text_color_state.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_login.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_login.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/mipmap-mdpi/ic_launcher.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_chip_text_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/chip_text_color_state.xml"
+        "merged": "com.worldheart.app-merged_res-60:/layout_item_health_history.xml.flat",
+        "source": "com.worldheart.app-main-62:/layout/item_health_history.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_ic_menu.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/ic_menu.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_item_health_history.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/item_health_history.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_ic_email.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/ic_email.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_login.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_login.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.worldheart.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_edit_text_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/edit_text_background.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/mipmap-mdpi_ic_launcher.xml.flat",
-        "source": "com.worldheart.app-main-6:/mipmap-mdpi/ic_launcher.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_role_badge.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/role_badge.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_item_health_history.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/item_health_history.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_circle_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/circle_background.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_edit_text_background.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/edit_text_background.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_action_assessment.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_action_assessment.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_dialog_background.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/dialog_background.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_bg_splash.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/bg_splash.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_switch_thumb_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/switch_thumb_color_state.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_bg_hero_dashboard.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/bg_hero_dashboard.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_ic_lock.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/ic_lock.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_email.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_email.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_nav_item_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/nav_item_color_state.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_signup.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_signup.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_prediction.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_prediction.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_bg_splash.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/bg_splash.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/menu_dashboard_menu.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/menu/dashboard_menu.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.worldheart.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_bg_page_wash.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/bg_page_wash.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_chip_background_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/chip_background_color_state.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_prediction.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_prediction.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_splash.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_splash.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/xml/data_extraction_rules.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_spinner_background.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/spinner_background.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_chip_background_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/chip_background_color_state.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_health_history.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_health_history.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_check_box_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/check_box_color_state.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_bg_gradient.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/bg_gradient.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_splash.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_splash.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/menu_dashboard_menu.xml.flat",
-        "source": "com.worldheart.app-main-6:/menu/dashboard_menu.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/layout_activity_health_history.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/layout/activity_health_history.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_check_box_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/check_box_color_state.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_nav_item_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/nav_item_color_state.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_dashboard.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_dashboard.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_wellness_leaf.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_wellness_leaf.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/xml_backup_rules.xml.flat",
-        "source": "com.worldheart.app-main-6:/xml/backup_rules.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_heart_pulse.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_heart_pulse.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/drawable_ic_heart_pulse.xml.flat",
-        "source": "com.worldheart.app-main-6:/drawable/ic_heart_pulse.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_spinner_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/spinner_background.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_profile.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_profile.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_menu.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_menu.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/layout_activity_signup.xml.flat",
-        "source": "com.worldheart.app-main-6:/layout/activity_signup.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/xml_backup_rules.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/xml/backup_rules.xml"
     },
     {
-        "merged": "com.worldheart.app-merged_res-4:/color_switch_track_color_state.xml.flat",
-        "source": "com.worldheart.app-main-6:/color/switch_track_color_state.xml"
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_radio_button_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/radio_button_color_state.xml"
+    },
+    {
+        "merged": "com.worldheart.app-merged_res-60:/layout_activity_signup.xml.flat",
+        "source": "com.worldheart.app-main-62:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_bg_tip_card.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/bg_tip_card.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_action_history.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_action_history.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_ic_action_profile.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/ic_action_profile.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_bottom_sheet_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/bottom_sheet_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_bg_gradient.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/drawable_dialog_background.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-merged_res-60:/color_switch_thumb_color_state.xml.flat",
+        "source": "/home/aj/.gradle/daemon/8.0/com.worldheart.app-main-62:/color/switch_thumb_color_state.xml"
+    },
+    {
+        "merged": "com.worldheart.app-merged_res-60:/drawable-night_bg_page_wash.xml.flat",
+        "source": "com.worldheart.app-main-62:/drawable-night/bg_page_wash.xml"
     }
 ]

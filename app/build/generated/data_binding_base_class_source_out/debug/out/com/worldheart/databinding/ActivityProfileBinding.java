@@ -12,6 +12,7 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.google.android.material.button.MaterialButton;
+import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.worldheart.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -26,6 +27,18 @@ public final class ActivityProfileBinding implements ViewBinding {
 
   @NonNull
   public final MaterialButton btnLogout;
+
+  @NonNull
+  public final MaterialButton btnThemeDark;
+
+  @NonNull
+  public final MaterialButton btnThemeLight;
+
+  @NonNull
+  public final MaterialButton btnThemeSystem;
+
+  @NonNull
+  public final MaterialButtonToggleGroup toggleTheme;
 
   @NonNull
   public final Toolbar toolbar;
@@ -47,11 +60,17 @@ public final class ActivityProfileBinding implements ViewBinding {
 
   private ActivityProfileBinding(@NonNull CoordinatorLayout rootView,
       @NonNull MaterialButton btnEditProfile, @NonNull MaterialButton btnLogout,
+      @NonNull MaterialButton btnThemeDark, @NonNull MaterialButton btnThemeLight,
+      @NonNull MaterialButton btnThemeSystem, @NonNull MaterialButtonToggleGroup toggleTheme,
       @NonNull Toolbar toolbar, @NonNull TextView tvDateOfBirth, @NonNull TextView tvEmail,
       @NonNull TextView tvName, @NonNull TextView tvPhoneNumber, @NonNull TextView tvRole) {
     this.rootView = rootView;
     this.btnEditProfile = btnEditProfile;
     this.btnLogout = btnLogout;
+    this.btnThemeDark = btnThemeDark;
+    this.btnThemeLight = btnThemeLight;
+    this.btnThemeSystem = btnThemeSystem;
+    this.toggleTheme = toggleTheme;
     this.toolbar = toolbar;
     this.tvDateOfBirth = tvDateOfBirth;
     this.tvEmail = tvEmail;
@@ -99,6 +118,30 @@ public final class ActivityProfileBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btnThemeDark;
+      MaterialButton btnThemeDark = ViewBindings.findChildViewById(rootView, id);
+      if (btnThemeDark == null) {
+        break missingId;
+      }
+
+      id = R.id.btnThemeLight;
+      MaterialButton btnThemeLight = ViewBindings.findChildViewById(rootView, id);
+      if (btnThemeLight == null) {
+        break missingId;
+      }
+
+      id = R.id.btnThemeSystem;
+      MaterialButton btnThemeSystem = ViewBindings.findChildViewById(rootView, id);
+      if (btnThemeSystem == null) {
+        break missingId;
+      }
+
+      id = R.id.toggleTheme;
+      MaterialButtonToggleGroup toggleTheme = ViewBindings.findChildViewById(rootView, id);
+      if (toggleTheme == null) {
+        break missingId;
+      }
+
       id = R.id.toolbar;
       Toolbar toolbar = ViewBindings.findChildViewById(rootView, id);
       if (toolbar == null) {
@@ -136,7 +179,8 @@ public final class ActivityProfileBinding implements ViewBinding {
       }
 
       return new ActivityProfileBinding((CoordinatorLayout) rootView, btnEditProfile, btnLogout,
-          toolbar, tvDateOfBirth, tvEmail, tvName, tvPhoneNumber, tvRole);
+          btnThemeDark, btnThemeLight, btnThemeSystem, toggleTheme, toolbar, tvDateOfBirth, tvEmail,
+          tvName, tvPhoneNumber, tvRole);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

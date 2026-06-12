@@ -6,7 +6,7 @@
 ```
 app
 ```
-(or any name you prefer like "WorldHeart App")
+(or any name you prefer like "DiaCheck App")
 
 ### Module:
 ```
@@ -21,7 +21,7 @@ app
 
 ### Target Device:
 - **Target:** `USB Device` or `Open Select Deployment Target Dialog`
-- Your device should appear: `3085946709000GU`
+- Your device should appear in the connected list.
 
 ### Package Name (Application ID):
 ```
@@ -75,4 +75,3 @@ app → Tasks → install → installDebug
 5. Click **OK**
 
 That's it! The green Run button should work now.
-

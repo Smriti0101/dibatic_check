@@ -36,7 +36,7 @@ object PDFReportGenerator {
             
             // Title
             val titleFont = Font(Font.FontFamily.HELVETICA, 20f, Font.BOLD, BaseColor.BLACK)
-            val title = Paragraph("Heart Health Report", titleFont)
+            val title = Paragraph("Diabetes risk report", titleFont)
             title.alignment = Element.ALIGN_CENTER
             title.spacingAfter = 20f
             document.add(title)
@@ -70,11 +70,17 @@ object PDFReportGenerator {
                 
                 addTableRow(healthTable, "Age", healthData.age.toString())
                 addTableRow(healthTable, "Gender", healthData.gender.name)
-                addTableRow(healthTable, "Blood Pressure", "${healthData.restingBloodPressure} mmHg")
-                addTableRow(healthTable, "Cholesterol", "${healthData.cholesterol} mg/dL")
-                addTableRow(healthTable, "Max Heart Rate", "${healthData.maxHeartRate} bpm")
-                addTableRow(healthTable, "Chest Pain Type", healthData.chestPainType.name)
-                addTableRow(healthTable, "Exercise Angina", if (healthData.exerciseInducedAngina) "Yes" else "No")
+                addTableRow(healthTable, "Pregnancies", healthData.pregnancies.toString())
+                addTableRow(healthTable, "Glucose", "${healthData.glucose} mg/dL")
+                addTableRow(healthTable, "Blood pressure", "${healthData.bloodPressure} mmHg")
+                addTableRow(healthTable, "Skin thickness", "${healthData.skinThickness} mm")
+                addTableRow(healthTable, "Insulin", "${healthData.insulin} μU/mL")
+                addTableRow(healthTable, "BMI", String.format(Locale.getDefault(), "%.1f", healthData.bmi))
+                addTableRow(
+                    healthTable,
+                    "Diabetes pedigree",
+                    String.format(Locale.getDefault(), "%.3f", healthData.diabetesPedigreeFunction)
+                )
                 
                 document.add(healthTable)
                 document.add(Paragraph(" "))

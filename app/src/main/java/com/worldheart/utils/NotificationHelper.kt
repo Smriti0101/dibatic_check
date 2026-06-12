@@ -13,8 +13,8 @@ import com.worldheart.ui.dashboard.DashboardActivity
 import timber.log.Timber
 
 object NotificationHelper {
-    private const val CHANNEL_ID = "heart_check_channel"
-    private const val CHANNEL_NAME = "Heart Check Notifications"
+    private const val CHANNEL_ID = "diacheck_channel"
+    private const val CHANNEL_NAME = "DiaCheck notifications"
     private const val CHANNEL_DESCRIPTION = "Notifications for health reminders and alerts"
     
     fun createNotificationChannel(context: Context) {

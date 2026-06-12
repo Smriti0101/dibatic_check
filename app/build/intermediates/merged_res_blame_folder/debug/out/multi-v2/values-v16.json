@@ -1,20 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.worldheart.app-mergeDebugResources-2:/values-v16/values-v16.xml",
+            "outputFile": "com.worldheart.app-mergeDebugResources-58:/values-v16/values-v16.xml",
             "map": [
                 {
-                    "source": "/tmp/cursor-sandbox-cache/8f541cb5bba9243d33eab9f6f87caca7/gradle/caches/transforms-3/8cd6872c1d6d3a6ca30ee9a440141228/transformed/core-1.12.0/res/values-v16/values-v16.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "65",
-                        "endOffsets": "116"
-                    }
-                },
-                {
-                    "source": "/tmp/cursor-sandbox-cache/8f541cb5bba9243d33eab9f6f87caca7/gradle/caches/transforms-3/604f3f34f4fa8b68fcde0ca12f44fd75/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "source": "/home/aj/.gradle/caches/transforms-3/604f3f34f4fa8b68fcde0ca12f44fd75/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -30,6 +20,16 @@
                         "endLines": "6",
                         "endColumns": "12",
                         "endOffsets": "289"
+                    }
+                },
+                {
+                    "source": "/home/aj/.gradle/caches/transforms-3/8cd6872c1d6d3a6ca30ee9a440141228/transformed/core-1.12.0/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
                     }
                 }
             ]

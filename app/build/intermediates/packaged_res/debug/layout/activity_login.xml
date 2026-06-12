@@ -24,10 +24,9 @@
         android:layout_marginBottom="32dp">
 
         <ImageView
-            android:layout_width="80dp"
-            android:layout_height="80dp"
-            android:src="@drawable/ic_heart_pulse"
-            android:tint="@color/primary_gold"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:src="@drawable/ic_wellness_leaf"
             android:contentDescription="@string/app_logo" />
 
         <TextView
@@ -55,9 +54,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="24dp"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="8dp"
-        app:cardBackgroundColor="@color/white_alpha_90"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:cardBackgroundColor="@color/white"
         app:layout_constraintTop_toBottomOf="@id/logoLayout"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -98,9 +97,9 @@
                 android:hint="@string/email_address"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                 app:startIconDrawable="@drawable/ic_email"
-                app:startIconTint="@color/primary_gold"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:startIconTint="@color/primary"
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/etEmail"
@@ -120,11 +119,11 @@
                 android:hint="@string/password"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                 app:startIconDrawable="@drawable/ic_lock"
-                app:startIconTint="@color/primary_gold"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold"
+                app:startIconTint="@color/primary"
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary"
                 app:endIconMode="password_toggle"
-                app:endIconTint="@color/primary_gold">
+                app:endIconTint="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/etPassword"
@@ -142,7 +141,7 @@
                 android:layout_height="wrap_content"
                 android:text="@string/forgot_password"
                 android:textSize="12sp"
-                android:textColor="@color/primary_gold"
+                android:textColor="@color/primary"
                 android:layout_gravity="end"
                 android:layout_marginTop="8dp"
                 android:layout_marginBottom="24dp" />
@@ -156,8 +155,8 @@
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:textColor="@color/white"
-                app:backgroundTint="@color/primary_gold"
-                app:cornerRadius="8dp"
+                app:backgroundTint="@color/primary"
+                app:cornerRadius="16dp"
                 app:elevation="4dp" />
 
             <!-- Progress Bar -->
@@ -191,7 +190,7 @@
                     android:text="@string/sign_up"
                     android:textSize="14sp"
                     android:textStyle="bold"
-                    android:textColor="@color/primary_gold"
+                    android:textColor="@color/primary"
                     android:layout_marginStart="4dp" />
 
             </LinearLayout>

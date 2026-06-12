@@ -1,4 +1,4 @@
-# WorldHeart Android on Arch Linux - Quick Setup
+# DiaCheck Android on Arch Linux - Quick Setup
 
 ## 🚀 Quick Start (15 minutes)
 
@@ -65,12 +65,12 @@ sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 ```bash
 # Clone project
 mkdir -p ~/Development && cd ~/Development
-git clone https://github.com/your-username/WorldHeart-Android.git
-cd WorldHeart-Android
+git clone https://github.com/your-username/dibatic_check.git
+cd dibatic_check
 
 # Configure project
-echo 'API_BASE_URL="https://api.worldheart.com/"' > local.properties
-echo 'ML_MODEL_PATH="src/main/assets/models/heart_disease_model.tflite"' >> local.properties
+echo 'API_BASE_URL="https://api.diacheck.com/"' > local.properties
+echo 'ML_MODEL_PATH="src/main/assets/models/diabetes_model.tflite"' >> local.properties
 
 # Make gradlew executable
 chmod +x gradlew
@@ -136,7 +136,7 @@ android-studio
 adb devices
 
 # View logs
-adb logcat
+adb logcat | grep -i worldheart
 
 # Start emulator
 emulator -avd Pixel_6_API_34
@@ -149,7 +149,7 @@ emulator -avd Pixel_6_API_34
 
 You should now be able to:
 1. Open Android Studio
-2. Import the WorldHeart project
+2. Import the DiaCheck project (`dibatic_check` folder)
 3. Build and run the app
 4. Start developing!
 

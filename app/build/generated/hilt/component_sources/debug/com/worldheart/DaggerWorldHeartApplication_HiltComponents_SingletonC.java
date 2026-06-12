@@ -31,7 +31,8 @@ import com.worldheart.di.NetworkModule;
 import com.worldheart.di.NetworkModule_ProvideApiServiceFactory;
 import com.worldheart.di.NetworkModule_ProvideOkHttpClientFactory;
 import com.worldheart.di.NetworkModule_ProvideRetrofitFactory;
-import com.worldheart.ml.HeartDiseasePredictor;
+import com.worldheart.ml.DiabetesPredictor;
+import com.worldheart.ml.FeatureProcessor;
 import com.worldheart.ui.auth.AuthViewModel;
 import com.worldheart.ui.auth.AuthViewModel_HiltModules_KeyModule_ProvideFactory;
 import com.worldheart.ui.auth.LoginActivity;
@@ -529,7 +530,7 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
           return (T) new HealthHistoryViewModel(singletonCImpl.predictionRepositoryProvider.get(), singletonCImpl.healthInsightsRepositoryProvider.get());
 
           case 2: // com.worldheart.ui.prediction.PredictionViewModel 
-          return (T) new PredictionViewModel(singletonCImpl.heartDiseasePredictorProvider.get(), singletonCImpl.healthRepositoryProvider.get(), singletonCImpl.predictionRepositoryProvider.get());
+          return (T) new PredictionViewModel(singletonCImpl.diabetesPredictorProvider.get(), singletonCImpl.featureProcessorProvider.get(), singletonCImpl.healthRepositoryProvider.get(), singletonCImpl.predictionRepositoryProvider.get());
 
           default: throw new AssertionError(id);
         }
@@ -630,7 +631,9 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
 
     private Provider<Context> provideContextProvider;
 
-    private Provider<HeartDiseasePredictor> heartDiseasePredictorProvider;
+    private Provider<DiabetesPredictor> diabetesPredictorProvider;
+
+    private Provider<FeatureProcessor> featureProcessorProvider;
 
     private Provider<HealthRepository> healthRepositoryProvider;
 
@@ -656,8 +659,9 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
       this.provideHealthDataDaoProvider = DoubleCheck.provider(new SwitchingProvider<HealthDataDao>(singletonCImpl, 8));
       this.healthInsightsRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<HealthInsightsRepository>(singletonCImpl, 7));
       this.provideContextProvider = DoubleCheck.provider(new SwitchingProvider<Context>(singletonCImpl, 10));
-      this.heartDiseasePredictorProvider = DoubleCheck.provider(new SwitchingProvider<HeartDiseasePredictor>(singletonCImpl, 9));
-      this.healthRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<HealthRepository>(singletonCImpl, 11));
+      this.diabetesPredictorProvider = DoubleCheck.provider(new SwitchingProvider<DiabetesPredictor>(singletonCImpl, 9));
+      this.featureProcessorProvider = DoubleCheck.provider(new SwitchingProvider<FeatureProcessor>(singletonCImpl, 11));
+      this.healthRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<HealthRepository>(singletonCImpl, 12));
     }
 
     @Override
@@ -727,13 +731,16 @@ public final class DaggerWorldHeartApplication_HiltComponents_SingletonC {
           case 8: // com.worldheart.data.local.dao.HealthDataDao 
           return (T) AppModule_ProvideHealthDataDaoFactory.provideHealthDataDao(singletonCImpl.provideDatabaseProvider.get());
 
-          case 9: // com.worldheart.ml.HeartDiseasePredictor 
-          return (T) new HeartDiseasePredictor(singletonCImpl.provideContextProvider.get());
+          case 9: // com.worldheart.ml.DiabetesPredictor 
+          return (T) new DiabetesPredictor(singletonCImpl.provideContextProvider.get());
 
           case 10: // android.content.Context 
           return (T) AppModule_ProvideContextFactory.provideContext(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
 
-          case 11: // com.worldheart.data.repository.HealthRepository 
+          case 11: // com.worldheart.ml.FeatureProcessor 
+          return (T) new FeatureProcessor();
+
+          case 12: // com.worldheart.data.repository.HealthRepository 
           return (T) new HealthRepository(singletonCImpl.provideHealthDataDaoProvider.get());
 
           default: throw new AssertionError(id);

@@ -1,4 +1,4 @@
-# HeartCheck - Features Summary
+# DiaCheck - Features Summary
 
 ## ✅ Completed Industrial-Level Features
 

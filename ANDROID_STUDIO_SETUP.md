@@ -15,7 +15,7 @@
 Fill in these values:
 
 **Basic Tab:**
-- **Name:** `app` (or `WorldHeart App`)
+- **Name:** `app` (or `DiaCheck App`)
 - **Module:** Select `app` from dropdown
 - **Launch:** Select **"Default Activity"** (this will use SplashActivity automatically)
 - **Target:** Select **"USB Device"** or **"Open Select Deployment Target Dialog"**
@@ -31,7 +31,7 @@ Fill in these values:
 ### 5. Run
 - The green Run button should now work!
 - Click it or press `Shift + F10`
-- Select your device (`3085946709000GU`) when prompted
+- Select your connected device when prompted
 
 ---
 
@@ -62,7 +62,7 @@ Fill in these values:
 
 After creating the configuration:
 1. The dropdown next to Run button should show your configuration name
-2. Your device (`3085946709000GU`) should appear in the device dropdown
+2. Your device should appear in the device dropdown
 3. Green Run button should be clickable
 
 ---
@@ -84,4 +84,3 @@ If Run configuration still doesn't work, you can use Gradle directly:
 2. Navigate to: **app → Tasks → install**
 3. Double-click **installDebug**
 4. This will build and install the app on your device
-

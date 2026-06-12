@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout 
+<androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/bg_page_wash"
     tools:context=".ui.prediction.PredictionActivity">
 
     <com.google.android.material.appbar.AppBarLayout
@@ -28,35 +29,67 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="16dp">
+            android:padding="20dp">
 
-            <!-- Header -->
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/heart_disease_prediction"
-                android:textSize="24sp"
-                android:textStyle="bold"
-                android:textColor="@color/text_primary"
-                android:layout_marginBottom="8dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_wellness_leaf"
+                    android:tint="@color/primary"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginStart="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/diabetes_prediction"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:letterSpacing="0.02" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/health_information"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_secondary" />
+                </LinearLayout>
+            </LinearLayout>
 
             <TextView
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/health_information"
-                android:textSize="16sp"
+                android:layout_marginBottom="20dp"
+                android:padding="14dp"
+                android:background="@drawable/bg_tip_card"
+                android:text="@string/info_consult_doctor"
                 android:textColor="@color/text_secondary"
-                android:layout_marginBottom="24dp" />
+                android:textSize="13sp"
+                android:lineSpacingExtra="4dp" />
 
-            <!-- Age Input -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/tilAge"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="@string/age"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/etAge"
@@ -67,7 +100,6 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Gender Selection -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -106,19 +138,18 @@
 
             </RadioGroup>
 
-            <!-- Resting Blood Pressure -->
             <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilRestingBp"
+                android:id="@+id/tilPregnancies"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="@string/resting_blood_pressure"
+                android:hint="@string/pregnancies"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/etRestingBp"
+                    android:id="@+id/etPregnancies"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="number"
@@ -126,19 +157,18 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Cholesterol -->
             <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilCholesterol"
+                android:id="@+id/tilGlucose"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="@string/cholesterol"
+                android:hint="@string/glucose"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/etCholesterol"
+                    android:id="@+id/etGlucose"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="number"
@@ -146,19 +176,18 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Max Heart Rate -->
             <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilMaxHeartRate"
+                android:id="@+id/tilBloodPressure"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="@string/max_heart_rate"
+                android:hint="@string/blood_pressure"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/etMaxHeartRate"
+                    android:id="@+id/etBloodPressure"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="number"
@@ -166,19 +195,56 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Oldpeak -->
             <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilOldpeak"
+                android:id="@+id/tilSkinThickness"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="@string/oldpeak"
+                android:hint="@string/skin_thickness"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/etOldpeak"
+                    android:id="@+id/etSkinThickness"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:textColor="@color/text_primary" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilInsulin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="@string/insulin"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etInsulin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:textColor="@color/text_primary" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilBmi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="@string/bmi"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etBmi"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="numberDecimal"
@@ -186,140 +252,55 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- CA (Number of Major Vessels) -->
             <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilCa"
+                android:id="@+id/tilDiabetesPedigree"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="@string/ca"
+                android:hint="@string/diabetes_pedigree"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
+                app:boxStrokeColor="@color/primary"
+                app:hintTextColor="@color/primary">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/etCa"
+                    android:id="@+id/etDiabetesPedigree"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:inputType="number"
+                    android:inputType="numberDecimal"
                     android:textColor="@color/text_primary" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Switches -->
-            <com.google.android.material.switchmaterial.SwitchMaterial
-                android:id="@+id/switchFastingBloodSugar"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:text="@string/fasting_blood_sugar" />
-
-            <com.google.android.material.switchmaterial.SwitchMaterial
-                android:id="@+id/switchExerciseAngina"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:text="@string/exercise_induced_angina" />
-
-            <!-- Spinners -->
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilChestPainType"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:hint="@string/chest_pain_type"
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
-
-                <Spinner
-                    android:id="@+id/spinnerChestPainType"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilRestingEcg"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:hint="@string/resting_ecg"
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
-
-                <Spinner
-                    android:id="@+id/spinnerRestingEcg"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilSlope"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:hint="@string/slope"
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
-
-                <Spinner
-                    android:id="@+id/spinnerSlope"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilThal"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:hint="@string/thal"
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
-                app:boxStrokeColor="@color/primary_gold"
-                app:hintTextColor="@color/primary_gold">
-
-                <Spinner
-                    android:id="@+id/spinnerThal"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content" />
-
-            </com.google.android.material.textfield.TextInputLayout>
-
-            <!-- Progress Bar -->
             <ProgressBar
                 android:id="@+id/progressBar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:visibility="gone"
-                android:layout_marginTop="16dp" />
+                android:layout_marginTop="16dp"
+                android:indeterminateTint="@color/primary" />
 
-            <!-- Predict Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnPredict"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
-                android:text="@string/predict_heart_disease"
+                android:text="@string/predict_diabetes"
                 android:textColor="@color/white"
-                app:backgroundTint="@color/primary_gold"
-                app:cornerRadius="8dp"
+                app:backgroundTint="@color/primary"
+                app:cornerRadius="16dp"
                 app:elevation="4dp" />
 
-            <!-- Result Card -->
-            <androidx.cardview.widget.CardView
+            <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardResult"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
                 android:visibility="gone"
-                app:cardCornerRadius="16dp"
-                app:cardElevation="4dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="6dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/primary_light"
                 app:cardBackgroundColor="@color/surface">
 
                 <LinearLayout
@@ -363,7 +344,7 @@
 
                 </LinearLayout>
 
-            </androidx.cardview.widget.CardView>
+            </com.google.android.material.card.MaterialCardView>
 
         </LinearLayout>
 

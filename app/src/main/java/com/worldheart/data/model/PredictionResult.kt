@@ -48,11 +48,11 @@ data class PredictionResult(
 ) : Parcelable
 
 enum class Prediction {
-    @SerializedName("no_heart_disease")
-    NO_HEART_DISEASE,
-    
-    @SerializedName("heart_disease")
-    HEART_DISEASE
+    @SerializedName("no_diabetes")
+    NO_DIABETES,
+
+    @SerializedName("diabetes")
+    DIABETES
 }
 
 enum class RiskLevel {

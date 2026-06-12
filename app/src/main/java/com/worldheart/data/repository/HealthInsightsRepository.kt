@@ -30,12 +30,12 @@ class HealthInsightsRepository @Inject constructor(
             riskDistribution = predictions.groupBy { it.riskLevel }.mapValues { it.value.size },
             trendDirection = calculateTrendDirection(predictions),
             criticalAlerts = predictions.count { it.riskLevel == RiskLevel.CRITICAL },
-            healthMetrics = healthData.map { 
+            healthMetrics = healthData.map {
                 HealthMetricTrend(
                     date = it.createdAt,
-                    bloodPressure = it.restingBloodPressure,
-                    cholesterol = it.cholesterol,
-                    heartRate = it.maxHeartRate
+                    bloodPressure = it.bloodPressure,
+                    glucose = it.glucose,
+                    bmi = it.bmi
                 )
             }
         )
@@ -85,8 +85,8 @@ data class HealthTrends(
 data class HealthMetricTrend(
     val date: java.util.Date,
     val bloodPressure: Int,
-    val cholesterol: Int,
-    val heartRate: Int
+    val glucose: Int,
+    val bmi: Double
 )
 
 data class RiskStatistics(

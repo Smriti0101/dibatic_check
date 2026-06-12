@@ -17,10 +17,9 @@
         app:layout_constraintEnd_toEndOf="parent">
 
         <ImageView
-            android:layout_width="120dp"
-            android:layout_height="120dp"
-            android:src="@drawable/ic_heart_pulse"
-            android:tint="@color/primary_gold"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:src="@drawable/ic_wellness_leaf"
             android:contentDescription="@string/app_logo" />
 
         <TextView

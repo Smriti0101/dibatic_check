@@ -1,11 +1,11 @@
-# HeartCheck - Industrial-Grade Heart Disease Prediction App
+# DiaCheck - Industrial-Grade Diabetes Prediction App
 
-A comprehensive Android application for heart disease prediction using machine learning, built with modern Android development practices and industrial-level features.
+A comprehensive Android application for diabetes risk assessment and prediction using machine learning, built with modern Android development practices and industrial-level features.
 
 ## 🚀 Features
 
 ### Core Features
-- **ML-Powered Prediction**: TensorFlow Lite model for on-device heart disease prediction
+- **ML-Powered Prediction**: TensorFlow Lite model for on-device diabetes prediction
 - **User Authentication**: Secure login/signup with role-based access
 - **Health Data Management**: Comprehensive health parameter collection and storage
 - **Prediction History**: Track all predictions with detailed analytics
@@ -52,7 +52,7 @@ A comprehensive Android application for heart disease prediction using machine l
 1. **Splash Screen**: App initialization
 2. **Login/Signup**: User authentication
 3. **Dashboard**: Main navigation hub
-4. **Prediction**: Heart disease prediction form
+4. **Prediction**: Diabetes risk prediction form
 5. **Profile**: User profile management
 6. **Health History**: Prediction history with charts and trends
 
@@ -99,4 +99,4 @@ This is a personal project, but suggestions and improvements are welcome!
 
 ---
 
-**Built with ❤️ for better heart health monitoring**
+**Built with ❤️ for better diabetes health monitoring**

@@ -1,4 +1,4 @@
-# WorldHeart Android App Documentation
+# DiaCheck Android App Documentation
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -16,18 +16,18 @@
 
 ## Introduction
 
-WorldHeart is a comprehensive Android application that leverages machine learning to provide cardiovascular disease prediction. The app combines modern Android development practices with advanced AI algorithms to deliver accurate, real-time health assessments.
+DiaCheck is a comprehensive Android application that leverages machine learning to provide diabetes risk prediction. The app combines modern Android development practices with advanced AI algorithms to deliver accurate, real-time health assessments.
 
 ### Key Objectives
-- Provide accessible heart disease risk assessment
-- Enable early detection of cardiovascular issues
+- Provide accessible diabetes risk assessment
+- Enable early detection of elevated diabetes risk
 - Support both patients and healthcare professionals
 - Ensure data privacy and security
 - Deliver exceptional user experience
 
 ### Target Audience
-- **Patients**: Individuals seeking health monitoring
-- **Healthcare Employees**: Medical professionals using the platform
+- **Patients**: Individuals seeking health monitoring and risk insights
+- **Healthcare Employees**: Medical professionals using the platform to view patient trends
 - **Administrators**: System administrators managing the platform
 
 ## Architecture Overview
@@ -76,26 +76,26 @@ Using Hilt for dependency injection provides:
 - **Session Management**: Automatic token refresh
 - **Biometric Support**: Fingerprint/Face unlock
 
-### 2. Heart Disease Prediction
-- **ML-Powered Analysis**: 95.78% accuracy
-- **Real-time Processing**: On-device inference
+### 2. Diabetes Risk Prediction
+- **ML-Powered Analysis**: On-device inference
+- **Real-time Processing**: Fast local prediction using TensorFlow Lite
 - **Risk Classification**: Low, Medium, High, Critical
-- **Personalized Recommendations**: Based on risk factors
+- **Personalized Recommendations**: Based on input risk factors
 
 ### 3. Health Data Management
-- **Comprehensive Forms**: 13 health parameters
-- **Data Validation**: Input validation and sanitization
-- **Historical Records**: Past predictions and trends
+- **Comprehensive Forms**: 8 key health measurements
+- **Data Validation**: Client-side input validation and sanitization
+- **Historical Records**: Past predictions and trend analytics
 - **Data Export**: PDF reports for healthcare providers
 
 ### 4. Dashboard Interface
-- **Role-Based Views**: Different dashboards for different roles
-- **Interactive Charts**: Health metrics visualization
-- **Quick Actions**: Easy access to common features
+- **Role-Based Views**: Tailored dashboards for patients and staff
+- **Interactive Charts**: Trend visualization using MPAndroidChart
+- **Quick Actions**: Easy access to prediction tests and records
 - **Voice Announcements**: Audio feedback for accessibility
 
 ### 5. Advanced Features
-- **Offline Support**: Local data storage and sync
+- **Offline Support**: Room database persistence and synchronization
 - **Push Notifications**: Health reminders and alerts
 - **Dark Mode**: System-aware theme switching
 - **Multi-language Support**: Internationalization ready
@@ -118,16 +118,16 @@ Using Hilt for dependency injection provides:
 
 #### Machine Learning
 - **Framework**: TensorFlow Lite 2.14.0
-- **Model**: Custom heart disease prediction model
+- **Model**: Custom diabetes prediction model based on the Pima Indians dataset
 - **Optimization**: GPU acceleration and quantization
-- **Accuracy**: 95.78% prediction accuracy
+- **Accuracy**: High prediction accuracy on benchmark test sets
 
 ### Key Components
 
-#### 1. HeartDiseasePredictor
+#### 1. DiabetesPredictor
 ```kotlin
 @Singleton
-class HeartDiseasePredictor @Inject constructor(
+class DiabetesPredictor @Inject constructor(
     private val context: Context
 ) {
     fun predict(healthMetrics: HealthMetrics): PredictionResponse
@@ -149,11 +149,12 @@ class FeatureProcessor @Inject constructor() {
 ```kotlin
 @HiltViewModel
 class PredictionViewModel @Inject constructor(
-    private val heartDiseasePredictor: HeartDiseasePredictor,
+    private val diabetesPredictor: DiabetesPredictor,
+    private val featureProcessor: FeatureProcessor,
     private val healthRepository: HealthRepository,
     private val predictionRepository: PredictionRepository
 ) : ViewModel() {
-    fun predictHeartDisease(healthData: HealthData)
+    fun predictDiabetes(healthData: HealthData)
     fun toggleVoiceAnnouncement()
     fun savePredictionResult()
 }
@@ -162,154 +163,125 @@ class PredictionViewModel @Inject constructor(
 ## Machine Learning Integration
 
 ### Model Architecture
-- **Input Layer**: 13 features (health parameters)
-- **Hidden Layers**: 3 layers with ReLU activation
-- **Output Layer**: 2 classes (Heart Disease/No Heart Disease)
-- **Activation**: Softmax for probability distribution
+- **Input Layer**: 8 features (health parameters)
+- **Hidden Layers**: Fully connected layers with ReLU activation
+- **Output Layer**: 2 classes (Diabetes/No Diabetes)
+- **Activation**: Softmax/Sigmoid for probability distribution
 
 ### Feature Engineering
-1. **Age**: Normalized to 0-1 range
-2. **Gender**: Binary encoding (0=Female, 1=Male)
-3. **Chest Pain Type**: One-hot encoding (4 categories)
-4. **Blood Pressure**: Scaled to 0-1 range
-5. **Cholesterol**: Normalized based on medical ranges
-6. **Additional Features**: 8 more health parameters
+1. **Pregnancies**: Scaled relative to maximum normal range (0-20)
+2. **Glucose**: Scaled relative to plasma glucose concentration (0-250 mg/dL)
+3. **Blood Pressure**: Diastolic blood pressure scaled (0-200 mm Hg)
+4. **Skin Thickness**: Triceps skin fold thickness normalized (0-120 mm)
+5. **Insulin**: 2-Hour serum insulin normalized (0-900 μU/mL)
+6. **BMI**: Body mass index scaled (10.0-70.0)
+7. **Diabetes Pedigree Function**: Risk score based on family history (0.0-3.0)
+8. **Age**: User age scaled relative to maximum range (18-120 years)
 
 ### Model Optimization
-- **Quantization**: INT8 quantization for reduced size
-- **Pruning**: Remove unnecessary connections
-- **GPU Acceleration**: Use GPU for faster inference
-- **Batch Processing**: Efficient batch prediction
+- **Quantization**: INT8 quantization for reduced binary size
+- **GPU Acceleration**: TensorFlow Lite GPU delegate support
+- **Fallback Heuristics**: Automatic local fallback if the model is missing
 
 ### Prediction Pipeline
-1. **Data Collection**: User input through forms
-2. **Preprocessing**: Feature scaling and normalization
-3. **Inference**: TensorFlow Lite model prediction
-4. **Post-processing**: Risk level calculation
-5. **Recommendations**: Generate personalized advice
+1. **Data Collection**: User input through validation-protected forms
+2. **Preprocessing**: Feature scaling and normalization in `FeatureProcessor`
+3. **Inference**: TensorFlow Lite model prediction in `DiabetesPredictor`
+4. **Post-processing**: Risk level classification based on output probabilities
+5. **Recommendations**: Generate personalized medical suggestions
 
 ## Security Implementation
 
 ### Data Protection
-- **Encryption at Rest**: AES-256 encryption for sensitive data
-- **Encryption in Transit**: TLS 1.3 for network communications
-- **Secure Storage**: Android Keystore for API keys
-- **Data Anonymization**: Remove PII from analytics
+- **Encryption at Rest**: AES-256 encryption using AndroidX Security Crypto
+- **Encryption in Transit**: TLS 1.3 for API network calls
+- **Secure Storage**: EncryptedSharedPreferences for tokens and user sessions
+- **Data Anonymization**: Removal of PII from analytics logs
 
 ### Authentication & Authorization
-- **JWT Tokens**: Stateless authentication
-- **Role-Based Access**: Different permissions for different roles
-- **Session Management**: Secure token storage and refresh
-- **Biometric Authentication**: Fingerprint/Face unlock
+- **JWT Tokens**: Stateless authentication with automatic refresh
+- **Role-Based Access**: Specialized capabilities for Patients vs Employees
+- **Biometric Authentication**: BiometricPrompt API integration for secure unlocking
 
 ### Network Security
-- **Certificate Pinning**: Prevent man-in-the-middle attacks
-- **API Rate Limiting**: Prevent abuse and DDoS
-- **Input Validation**: Server-side validation
-- **CORS Configuration**: Cross-origin resource sharing
+- **Secure API Communication**: Trust manager validation
+- **Input Validation**: Strict client-side sanitization
 
 ### Code Security
-- **ProGuard Obfuscation**: Code minification and obfuscation
-- **Root Detection**: Prevent running on rooted devices
-- **Tamper Detection**: Detect app modification
-- **Secure Coding**: Follow OWASP guidelines
+- **ProGuard/R8**: Obfuscation and code minification enabled for release builds
+- **Secure Coding**: Prevention of SQL injection via Room compiled queries
 
 ## UI/UX Design
 
 ### Design Principles
 - **Medical Aesthetic**: Professional healthcare design
-- **Accessibility First**: WCAG 2.1 AA compliance
-- **Mobile-First**: Optimized for mobile devices
+- **Accessibility First**: WCAG 2.1 AA compliance (voice assistance, contrast)
+- **Mobile-First**: Optimized for various screen sizes
 - **Dark Mode Support**: System-aware theme switching
 
 ### Color Palette
-- **Primary**: Gold (#D4AF37) - Trust and premium feel
-- **Secondary**: Dark Gray (#4A4A4A) - Professional medical
-- **Background**: Light Gray (#FAFAFA) - Clean and modern
-- **Text**: Dark (#1A1A1A) - High contrast for readability
+- **Primary**: Deep teal and wellness greens - representing health and trust
+- **Background**: Soft clean whites and light washes
+- **Text**: High contrast charcoal and grays for readability
 
 ### Typography
-- **Display Font**: Sorts Mill Goudy - Elegant and readable
-- **Body Font**: Oranienbaum - Clean and modern
-- **Monospace**: Liter - Technical data display
+- Modern typography using system fonts optimized for readability and clean data presentation.
 
 ### Layout Principles
 - **Grid System**: 8dp grid for consistent spacing
-- **Card-Based Design**: Group related information
-- **Progressive Disclosure**: Show information as needed
-- **Responsive Design**: Adapt to different screen sizes
+- **Card-Based Design**: Group related metrics together
+- **Progressive Disclosure**: Show advanced stats only when requested
 
 ### Navigation
-- **Bottom Navigation**: Primary navigation
-- **Drawer Navigation**: Secondary navigation
-- **Breadcrumbs**: Show user location
-- **Back Navigation**: Consistent back behavior
+- **Bottom Navigation**: Fast access to Dashboard, Predictions, and History
+- **Consistent Back Navigation**: Standard back stack handling
 
 ## Testing Strategy
 
 ### Unit Testing
-- **ViewModel Testing**: Business logic validation
-- **Repository Testing**: Data layer testing
-- **Use Case Testing**: Application logic testing
-- **Utility Testing**: Helper function testing
+- **ViewModel Testing**: State validation and flow tests
+- **Repository Testing**: Mock repositories (e.g. `HealthRepositoryTest`) using Mockito
+- **Utility Testing**: Validation rules and math helpers
 
 ### Integration Testing
-- **API Testing**: Network layer validation
-- **Database Testing**: Data persistence testing
-- **ML Model Testing**: Prediction accuracy testing
-- **Navigation Testing**: User flow validation
+- **Database Testing**: Room memory database operations
+- **ML Model Testing**: Prediction accuracy and fallback checks
+- **Navigation Testing**: UI controller stack checks
 
 ### UI Testing
-- **Espresso Testing**: UI interaction testing
-- **Accessibility Testing**: Screen reader compatibility
-- **Performance Testing**: UI responsiveness
-- **Cross-Device Testing**: Different screen sizes
+- **Espresso Testing**: Component rendering and form input tests
+- **Accessibility Testing**: TalkBack readability checks
 
 ### Test Automation
-- **CI/CD Pipeline**: Automated testing on every commit
-- **Test Coverage**: Minimum 80% code coverage
-- **Performance Benchmarks**: Automated performance testing
-- **Security Testing**: Automated security scanning
+- **CI/CD Readiness**: Code quality checks (`./gradlew lint test`)
+- **Coverage**: Focus on model fallback and data layers
 
 ## Performance Optimization
 
 ### App Startup Optimization
-- **Lazy Loading**: Load components as needed
-- **Background Initialization**: Initialize in background
-- **Splash Screen**: Show while app loads
-- **Preloading**: Preload critical resources
+- **Lazy Initialization**: Load components only when requested
+- **Room Flow**: Asynchronous query rendering
+- **Splash Screen**: Brand splash during Hilt dependency setup
 
 ### Memory Optimization
-- **Leak Detection**: Use LeakCanary for memory leaks
-- **Image Optimization**: Compress and cache images
-- **Object Pooling**: Reuse objects when possible
-- **Garbage Collection**: Minimize GC pressure
+- **Image Optimization**: Glide implementation for efficient rendering
+- **Resource Releasing**: Release model interpreter resources in `onCleared()`
 
 ### Network Optimization
-- **Request Caching**: Cache API responses
-- **Image Compression**: Compress images before upload
-- **Batch Requests**: Combine multiple requests
-- **Offline Support**: Work without internet
-
-### Battery Optimization
-- **Background Tasks**: Use WorkManager efficiently
-- **Location Services**: Use only when necessary
-- **Sensor Usage**: Minimize sensor usage
-- **Wake Locks**: Avoid unnecessary wake locks
+- **Offline Caching**: Room DB serves as single source of truth (Offline-First)
+- **Background Syncing**: WorkManager handles batch uploads of pending local entries
 
 ## Deployment Guide
 
 ### Pre-Deployment Checklist
-- [ ] All tests passing
-- [ ] Code review completed
-- [ ] Security audit passed
-- [ ] Performance testing done
-- [ ] Accessibility testing completed
+- [ ] All unit and integration tests passing
+- [ ] Code quality check completed
+- [ ] Security configurations verified
+- [ ] TFLite fallback test verified
 - [ ] Documentation updated
 
 ### Build Configuration
 ```kotlin
-// Release build configuration
 buildTypes {
     release {
         isMinifyEnabled = true
@@ -318,88 +290,38 @@ buildTypes {
             getDefaultProguardFile("proguard-android-optimize.txt"),
             "proguard-rules.pro"
         )
-        signingConfig = signingConfigs.getByName("release")
     }
 }
 ```
 
-### Signing Configuration
-```kotlin
-// In app/build.gradle.kts
-signingConfigs {
-    create("release") {
-        storeFile = file("path/to/keystore.jks")
-        storePassword = System.getenv("KEYSTORE_PASSWORD")
-        keyAlias = System.getenv("KEY_ALIAS")
-        keyPassword = System.getenv("KEY_PASSWORD")
-    }
-}
+### Configuration
+`local.properties` needs:
+```properties
+API_BASE_URL="https://api.diacheck.com/"
+ML_MODEL_PATH="src/main/assets/models/diabetes_model.tflite"
 ```
-
-### Google Play Store
-1. **Create Release**: Build signed AAB
-2. **Upload to Play Console**: Upload to Google Play
-3. **Configure Store Listing**: Add app details
-4. **Set Pricing**: Free or paid app
-5. **Publish**: Release to production
-
-### Enterprise Distribution
-1. **Build Signed APK**: Create signed APK
-2. **Distribute via MDM**: Use mobile device management
-3. **Host on Server**: Provide download link
-4. **Install on Devices**: Manual installation
 
 ## Maintenance
 
 ### Regular Tasks
-- **Dependency Updates**: Keep dependencies current
-- **Security Patches**: Apply security updates
-- **Performance Monitoring**: Monitor app performance
-- **Crash Analysis**: Fix crashes and bugs
+- **Dependency Updates**: Keep libraries current
+- **Model Re-training**: Update the TFLite model when new data is available
+- **Performance monitoring**: Track local inference latency
 
 ### Monitoring
-- **Crashlytics**: Crash reporting and analysis
-- **Analytics**: User behavior tracking
-- **Performance**: App performance metrics
-- **Feedback**: User feedback collection
-
-### Updates
-- **Feature Updates**: Add new features
-- **Bug Fixes**: Fix reported issues
-- **Performance**: Optimize performance
-- **Security**: Address security vulnerabilities
+- **Crash Reporting**: Custom CrashReportingHelper logs key errors
+- **Analytics**: Custom AnalyticsHelper logs screen views and interaction events
 
 ## Future Enhancements
-
-### Short-term (3-6 months)
-- **Wear OS Support**: Smartwatch companion app
-- **Health Kit Integration**: Apple Health and Google Fit
-- **Telemedicine**: Video consultation features
-- **Push Notifications**: Health reminders
-
-### Medium-term (6-12 months)
-- **AI Chatbot**: Health assistant chatbot
-- **Predictive Analytics**: Advanced health predictions
-- **Social Features**: Health community features
-- **Integration APIs**: Third-party integrations
-
-### Long-term (1-2 years)
-- **Blockchain**: Secure health records
-- **IoT Integration**: Smart device connectivity
-- **Genomics**: DNA-based health insights
-- **Global Expansion**: Multi-country support
-
-### Research & Development
-- **Advanced ML Models**: Deep learning models
-- **Computer Vision**: Image-based diagnosis
-- **Natural Language**: Voice-based interactions
-- **Edge Computing**: On-device processing
+- **Wear OS Companion**: Real-time glucose trend tracking
+- **Google Health Connect**: Sync stats automatically
+- **AI Health Assistant**: Natural language chatbot for lifestyle tips
 
 ## Conclusion
 
-WorldHeart represents a significant advancement in mobile health technology, combining cutting-edge machine learning with intuitive user experience design. The comprehensive architecture ensures scalability, security, and maintainability while delivering accurate cardiovascular disease predictions.
+DiaCheck represents a significant advancement in mobile health technology, combining cutting-edge machine learning with intuitive user experience design. The comprehensive architecture ensures scalability, security, and maintainability while delivering accurate diabetes risk predictions.
 
-The modular design allows for easy extension and customization, making it suitable for various healthcare scenarios. With proper implementation and maintenance, WorldHeart can significantly impact cardiovascular disease prevention and early detection.
+The modular design allows for easy extension and customization, making it suitable for various healthcare scenarios. With proper implementation and maintenance, DiaCheck can significantly impact diabetes risk prevention and early detection.
 
 ---
 

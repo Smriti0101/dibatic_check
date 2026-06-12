@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# WorldHeart Android Development Setup Script for Arch Linux
+# DiaCheck Android Development Setup Script for Arch Linux
 # This script automates the setup process for Android development on Arch Linux
 
 set -e  # Exit on error
@@ -61,7 +61,7 @@ add_to_shell_config() {
 
 # Main setup function
 main() {
-    print_status "Starting WorldHeart Android Development Setup on Arch Linux"
+    print_status "Starting DiaCheck Android Development Setup on Arch Linux"
     
     # Check if running on Arch Linux
     if [[ ! -f /etc/arch-release ]]; then
@@ -211,7 +211,7 @@ main() {
     echo "Next steps:"
     echo "1. Restart your terminal or run: source $SHELL_CONFIG"
     echo "2. Start Android Studio: android-studio"
-    echo "3. Clone the WorldHeart project"
+    echo "3. Clone the DiaCheck project (dibatic_check)"
     echo "4. Start developing!"
     echo ""
     echo "For troubleshooting, check the setup guide documentation."
